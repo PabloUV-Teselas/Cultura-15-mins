@@ -305,6 +305,7 @@ function pintarLista(cerca) {
     li.onclick = () => {
       plegarLista(true);
       mapa.flyTo({ center: f.geometry.coordinates, zoom: 18, pitch: 60 });
+      abrirFicha([f], f.geometry.coordinates);
     };
     ul.append(li);
   }
@@ -408,12 +409,84 @@ mapa.on("load", async () => {
 mapa.on("click", e => {
   const f = mapa.queryRenderedFeatures(e.point, { layers: ["rebanadas", "equip"] })[0];
   if (f) {
-    new maplibregl.Popup().setLngLat(e.lngLat)
-      .setText(f.properties.nombres || f.properties.nombre).addTo(mapa);
+    const lista = f.layer.id === "equip"
+      ? equipamientos.features.filter(g => g.properties.id === f.properties.id)
+      : equipPorNombres(f.properties.nombres, [e.lngLat.lng, e.lngLat.lat]);
+    if (lista.length) abrirFicha(lista, [e.lngLat.lng, e.lngLat.lat]);
+    else new maplibregl.Popup().setLngLat(e.lngLat).setText(f.properties.nombres || "").addTo(mapa);
   } else {
     calcular([e.lngLat.lng, e.lngLat.lat]);
   }
 });
+
+// ===== FICHA DEL EQUIPAMIENTO: web, llamar, correo y cómo llegar =============
+let popupFicha = null;
+const esIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+              (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+// Los equipamientos de un edificio, buscados por nombre cerca del punto tocado
+function equipPorNombres(nombres, p) {
+  const lista = (nombres || "").split(" · ");
+  return equipamientos.features.filter(g =>
+    lista.includes(g.properties.nombre) && distM(p, g.geometry.coordinates) < 200);
+}
+
+// Arreglos de los datos de origen
+function limpiarTel(t) {
+  const m = String(t).match(/\+?[\d\s.]{9,}/);           // primer número si hay varios
+  return m ? m[0].replace(/[\s.]/g, "") : null;
+}
+function limpiarWeb(w) {
+  w = String(w).trim().split(/\s+/)[0].replace(/València/g, "valencia");
+  return /^https?:\/\//i.test(w) ? w : "https://" + w;
+}
+const limpiarMail = m => String(m).trim().split(/[\s;,]+/)[0].replace(/València/g, "valencia");
+
+function boton(texto, href, clase) {
+  const a = document.createElement("a");
+  a.textContent = texto; a.href = href; a.className = "accion " + (clase || "");
+  if (href.startsWith("http")) { a.target = "_blank"; a.rel = "noopener"; }
+  return a;
+}
+
+function bloqueFicha(f) {
+  const p = f.properties;
+  const [lon, lat] = f.geometry.coordinates;
+  const div = document.createElement("div");
+  div.className = "ficha";
+
+  const h = document.createElement("strong");
+  h.textContent = p.nombre;
+  const sub = document.createElement("span");
+  sub.className = "sub";
+  sub.textContent = [(p.tipo || "").toLowerCase(), p.min != null && p.cerca ? `${p.min} min andando` : null]
+    .filter(Boolean).join(" · ");
+  const dir = document.createElement("span");
+  dir.className = "dir";
+  dir.textContent = [p.direccion, p.municipio].filter(Boolean).join(", ");
+
+  const acciones = document.createElement("div");
+  acciones.className = "acciones";
+  const tel = p.telefono && limpiarTel(p.telefono);
+  if (tel) acciones.append(boton("📞 Llamar", "tel:" + tel, "llamar"));
+  if (p.web) acciones.append(boton("🌐 Web", limpiarWeb(p.web)));
+  if (p.email) acciones.append(boton("✉️ Correo", "mailto:" + limpiarMail(p.email)));
+  const ruta = esIOS
+    ? `https://maps.apple.com/?daddr=${lat},${lon}&dirflg=w`
+    : `https://www.google.com/maps/dir/?api=1&destination=${lat},${lon}&travelmode=walking`;
+  acciones.append(boton("🚶 Cómo llegar", ruta));
+
+  div.append(h, sub, dir, acciones);
+  return div;
+}
+
+function abrirFicha(lista, lngLat) {
+  if (popupFicha) popupFicha.remove();
+  const cont = document.createElement("div");
+  lista.forEach(f => cont.append(bloqueFicha(f)));
+  popupFicha = new maplibregl.Popup({ maxWidth: "300px", offset: 12, className: "popup-ficha" })
+    .setLngLat(lngLat).setDOMContent(cont).addTo(mapa);
+}
 
 document.getElementById("btn-gps").onclick = () => {
   if (!navigator.geolocation) { aviso("Tu navegador no permite la ubicación."); return; }

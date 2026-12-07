@@ -89,3 +89,16 @@ body.lista-abierta #btn-gps { bottom: calc(55vh + 16px); }
   #controles { width: auto; left: 10px; right: 64px; top: calc(10px + env(safe-area-inset-top)); padding: 10px 12px; }
   #controles h1 { font-size: 14px; }
 }
+
+/* Ficha del equipamiento */
+.popup-ficha .maplibregl-popup-content { border-radius: 12px; padding: 12px 14px; background: #fbf8f2; max-height: 45vh; overflow-y: auto; }
+.popup-ficha .maplibregl-popup-close-button { font-size: 20px; padding: 2px 8px; }
+.ficha { display: flex; flex-direction: column; gap: 3px; font-size: 13px; color: #333; }
+.ficha + .ficha { border-top: 1px solid #e5ddd0; margin-top: 10px; padding-top: 10px; }
+.ficha strong { font-size: 14px; padding-right: 18px; }
+.ficha .sub { color: #b8312b; font-size: 12px; }
+.ficha .dir { color: #666; font-size: 12px; }
+.acciones { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.accion { text-decoration: none; border: 1px solid #ccc; background: #fff; color: #333;
+  border-radius: 14px; padding: 6px 10px; font-size: 12px; font-weight: 600; }
+.accion.llamar { background: #7a0d1c; border-color: #7a0d1c; color: #fff; }

@@ -7,7 +7,7 @@
 //   los descarga y los guarda.
 // Al publicar datos nuevos, subir el número de VERSION para renovar la caché.
 // =============================================================================
-const VERSION = "v1";
+const VERSION = "v2";
 const BASICO = ["./", "index.html", "style.css", "app.js", "manifest.json",
                 "iconos/icono-192.png", "iconos/apple-touch-icon.png"];
 
