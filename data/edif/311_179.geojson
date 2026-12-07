@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "311_179",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD UNIÓN MUSICAL VIRGEN DE GRACIA", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.658852, 39.040085 ], [ -0.658777, 39.040108 ], [ -0.658762, 39.04008 ], [ -0.658757, 39.040073 ], [ -0.658738, 39.040041 ], [ -0.658702, 39.03998 ], [ -0.658777, 39.039959 ], [ -0.658786, 39.039974 ], [ -0.658852, 39.040085 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD UNIÓN MUSICAL VIRGEN DE GRACIA", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.658762, 39.039935 ], [ -0.658688, 39.039957 ], [ -0.658672, 39.03993 ], [ -0.658669, 39.039925 ], [ -0.658743, 39.039903 ], [ -0.658762, 39.039935 ] ] ] } }
+]
+}

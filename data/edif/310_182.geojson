@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "310_182",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "FOMENTO MUSICAL DE NAVARRÉS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.693177, 39.099985 ], [ -0.693203, 39.100002 ], [ -0.693181, 39.100029 ], [ -0.693155, 39.100011 ], [ -0.693177, 39.099985 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "FOMENTO MUSICAL DE NAVARRÉS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.693162, 39.099933 ], [ -0.693137, 39.099958 ], [ -0.693158, 39.099972 ], [ -0.693135, 39.099997 ], [ -0.693126, 39.099992 ], [ -0.693084, 39.099964 ], [ -0.693128, 39.099909 ], [ -0.693162, 39.099933 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "FOMENTO MUSICAL DE NAVARRÉS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.693162, 39.099933 ], [ -0.69329, 39.100023 ], [ -0.693249, 39.100075 ], [ -0.693181, 39.100029 ], [ -0.693203, 39.100002 ], [ -0.693177, 39.099985 ], [ -0.693158, 39.099972 ], [ -0.693137, 39.099958 ], [ -0.693162, 39.099933 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "MUSEO PARROQUIAL DE LA ASUNCIÓN DE NUESTRA SEÑORA DE NAVARRÉS", "fuente": "cat_cultural", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.693111, 39.101341 ], [ -0.69325, 39.10126 ], [ -0.693378, 39.101392 ], [ -0.693214, 39.10149 ], [ -0.693118, 39.101546 ], [ -0.693015, 39.101606 ], [ -0.693011, 39.101606 ], [ -0.692994, 39.101596 ], [ -0.692993, 39.101596 ], [ -0.692992, 39.101595 ], [ -0.692958, 39.101616 ], [ -0.692925, 39.101583 ], [ -0.692939, 39.101575 ], [ -0.692901, 39.101537 ], [ -0.692923, 39.101524 ], [ -0.692883, 39.101482 ], [ -0.692963, 39.101435 ], [ -0.693001, 39.101414 ], [ -0.693117, 39.101349 ], [ -0.693111, 39.101341 ] ] ] } }
+]
+}

@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "397_281",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Parroquia de San Cristóbal (Begues, Barcelona). Biblioteca Casal d'Esplai · Biblioteca Milà y Fontanals (Begues, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.922854, 41.331228 ], [ 1.922846, 41.33123 ], [ 1.922799, 41.331242 ], [ 1.922767, 41.331251 ], [ 1.922735, 41.331259 ], [ 1.922708, 41.331266 ], [ 1.922672, 41.331276 ], [ 1.922683, 41.331304 ], [ 1.922728, 41.331398 ], [ 1.92291, 41.331349 ], [ 1.922854, 41.331228 ] ], [ [ 1.922782, 41.331335 ], [ 1.922768, 41.331304 ], [ 1.922807, 41.331293 ], [ 1.922821, 41.331324 ], [ 1.922782, 41.331335 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Parroquia de San Cristóbal (Begues, Barcelona). Biblioteca Casal d'Esplai · Biblioteca Milà y Fontanals (Begues, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.922821, 41.331324 ], [ 1.922807, 41.331293 ], [ 1.922768, 41.331304 ], [ 1.922782, 41.331335 ], [ 1.922821, 41.331324 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Parroquia de San Cristóbal (Begues, Barcelona). Biblioteca Casal d'Esplai · Biblioteca Milà y Fontanals (Begues, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.922728, 41.331398 ], [ 1.922789, 41.331522 ], [ 1.922959, 41.331477 ], [ 1.922968, 41.331475 ], [ 1.92291, 41.331349 ], [ 1.922728, 41.331398 ] ], [ [ 1.92284, 41.331454 ], [ 1.922827, 41.331425 ], [ 1.922863, 41.331416 ], [ 1.922876, 41.331444 ], [ 1.92284, 41.331454 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Parroquia de San Cristóbal (Begues, Barcelona). Biblioteca Casal d'Esplai · Biblioteca Milà y Fontanals (Begues, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.922876, 41.331444 ], [ 1.922863, 41.331416 ], [ 1.922827, 41.331425 ], [ 1.92284, 41.331454 ], [ 1.922876, 41.331444 ] ] ] } }
+]
+}

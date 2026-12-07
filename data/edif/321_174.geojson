@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "321_174",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Benicolet,  Valencia/València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.347518, 38.918669 ], [ -0.347521, 38.918696 ], [ -0.347526, 38.918733 ], [ -0.347495, 38.918734 ], [ -0.347355, 38.918741 ], [ -0.347337, 38.918606 ], [ -0.347331, 38.91856 ], [ -0.34739, 38.918557 ], [ -0.347392, 38.918557 ], [ -0.347413, 38.918555 ], [ -0.347421, 38.918555 ], [ -0.347441, 38.918554 ], [ -0.347502, 38.918551 ], [ -0.347511, 38.918621 ], [ -0.347457, 38.918626 ], [ -0.347464, 38.918673 ], [ -0.347518, 38.918669 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Benicolet,  Valencia/València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.347337, 38.918606 ], [ -0.347324, 38.918607 ], [ -0.347317, 38.918551 ], [ -0.347389, 38.918547 ], [ -0.34739, 38.918557 ], [ -0.347331, 38.91856 ], [ -0.347337, 38.918606 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Benicolet,  Valencia/València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.347392, 38.918557 ], [ -0.347392, 38.918554 ], [ -0.347412, 38.918553 ], [ -0.347413, 38.918555 ], [ -0.347392, 38.918557 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Benicolet,  Valencia/València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.347421, 38.918555 ], [ -0.34742, 38.918552 ], [ -0.347441, 38.918551 ], [ -0.347441, 38.918554 ], [ -0.347421, 38.918555 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT MUSICAL BENICOLET", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.347241, 38.919331 ], [ -0.347106, 38.919362 ], [ -0.347078, 38.919276 ], [ -0.347121, 38.919268 ], [ -0.347214, 38.91925 ], [ -0.347241, 38.919331 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT MUSICAL BENICOLET", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.347359, 38.919223 ], [ -0.347449, 38.91921 ], [ -0.347478, 38.919295 ], [ -0.347386, 38.919309 ], [ -0.347359, 38.919223 ] ] ] } }
+]
+}

@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "400_308",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Sant Pere Almató (Sant Feliu Sasserra, Barcelona)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.022664, 41.943701 ], [ 2.022665, 41.943712 ], [ 2.022771, 41.9437 ], [ 2.022773, 41.943676 ], [ 2.022774, 41.943676 ], [ 2.022778, 41.943647 ], [ 2.02266, 41.943661 ], [ 2.022662, 41.943675 ], [ 2.022664, 41.943696 ], [ 2.022664, 41.943701 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Sant Pere Almató (Sant Feliu Sasserra, Barcelona)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.022869, 41.943612 ], [ 2.022826, 41.94361 ], [ 2.022783, 41.943607 ], [ 2.022774, 41.943676 ], [ 2.022773, 41.943676 ], [ 2.022771, 41.9437 ], [ 2.022665, 41.943712 ], [ 2.022667, 41.943729 ], [ 2.022672, 41.943784 ], [ 2.022673, 41.943789 ], [ 2.022859, 41.943762 ], [ 2.022873, 41.943612 ], [ 2.022869, 41.943612 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Sant Pere Almató (Sant Feliu Sasserra, Barcelona)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.022585, 41.943666 ], [ 2.022622, 41.943663 ], [ 2.022627, 41.943663 ], [ 2.022627, 41.943637 ], [ 2.022581, 41.943637 ], [ 2.022572, 41.943638 ], [ 2.022577, 41.943667 ], [ 2.022585, 41.943666 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Sant Pere Almató (Sant Feliu Sasserra, Barcelona)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.022881, 41.943519 ], [ 2.022882, 41.943516 ], [ 2.022794, 41.943521 ], [ 2.022783, 41.943607 ], [ 2.022826, 41.94361 ], [ 2.022869, 41.943612 ], [ 2.022873, 41.943612 ], [ 2.022881, 41.943519 ], [ 2.022881, 41.943519 ] ] ] } }
+]
+}

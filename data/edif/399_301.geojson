@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "399_301",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "ESPAI ANIMACIONS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.99114, 41.789252 ], [ 1.991023, 41.789309 ], [ 1.991066, 41.789373 ], [ 1.991168, 41.789338 ], [ 1.991175, 41.789346 ], [ 1.991204, 41.789331 ], [ 1.99114, 41.789252 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "ESPAI ANIMACIONS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.991213, 41.789217 ], [ 1.99114, 41.789252 ], [ 1.991204, 41.789331 ], [ 1.991245, 41.78931 ], [ 1.991268, 41.7893 ], [ 1.991213, 41.789217 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "ESPAI ANIMACIONS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.991292, 41.789289 ], [ 1.991288, 41.789284 ], [ 1.991235, 41.789206 ], [ 1.991213, 41.789217 ], [ 1.991268, 41.7893 ], [ 1.991292, 41.789289 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "ESPAI ANIMACIONS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.991268, 41.7893 ], [ 1.991245, 41.78931 ], [ 1.99126, 41.789331 ], [ 1.991306, 41.78931 ], [ 1.991292, 41.789289 ], [ 1.991268, 41.7893 ] ] ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "409_314",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Sala Polivalent Edifici de les Monges · Biblioteca Joan Vaqué i Casas L'Esqueller (Sant Pere de Torelló, Barcelona)", "fuente": "cat_cultural", "niveles": "0,2", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.29496, 42.076513 ], [ 2.294967, 42.076524 ], [ 2.294973, 42.076521 ], [ 2.295211, 42.076437 ], [ 2.29521, 42.076434 ], [ 2.295133, 42.076314 ], [ 2.294847, 42.076421 ], [ 2.2949, 42.076503 ], [ 2.294907, 42.0765 ], [ 2.294924, 42.076527 ], [ 2.294931, 42.076524 ], [ 2.294935, 42.076523 ], [ 2.294957, 42.076514 ], [ 2.29496, 42.076513 ] ] ] } }
+]
+}

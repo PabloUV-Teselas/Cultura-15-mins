@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "402_281",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Antoni Martín (El Prat de Llobregat, El, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 5.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.089983, 41.32371 ], [ 2.090039, 41.323579 ], [ 2.089972, 41.323563 ], [ 2.089883, 41.323541 ], [ 2.089836, 41.32353 ], [ 2.089809, 41.323595 ], [ 2.089781, 41.323661 ], [ 2.089787, 41.323662 ], [ 2.089791, 41.323663 ], [ 2.089798, 41.323665 ], [ 2.089983, 41.32371 ] ], [ [ 2.089883, 41.323637 ], [ 2.089879, 41.323647 ], [ 2.089847, 41.323639 ], [ 2.089873, 41.323579 ], [ 2.089905, 41.323587 ], [ 2.0899, 41.323598 ], [ 2.089916, 41.323602 ], [ 2.089922, 41.323589 ], [ 2.089967, 41.3236 ], [ 2.089936, 41.32367 ], [ 2.089892, 41.32366 ], [ 2.0899, 41.323641 ], [ 2.089883, 41.323637 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Antoni Martín (El Prat de Llobregat, El, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 6.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.089916, 41.323602 ], [ 2.0899, 41.323641 ], [ 2.089892, 41.32366 ], [ 2.089936, 41.32367 ], [ 2.089967, 41.3236 ], [ 2.089922, 41.323589 ], [ 2.089916, 41.323602 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Antoni Martín (El Prat de Llobregat, El, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.089916, 41.323602 ], [ 2.0899, 41.323598 ], [ 2.089905, 41.323587 ], [ 2.089873, 41.323579 ], [ 2.089847, 41.323639 ], [ 2.089879, 41.323647 ], [ 2.089883, 41.323637 ], [ 2.0899, 41.323641 ], [ 2.089916, 41.323602 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Antoni Martín (El Prat de Llobregat, El, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.089688, 41.323638 ], [ 2.089781, 41.323661 ], [ 2.089809, 41.323595 ], [ 2.089836, 41.32353 ], [ 2.089834, 41.323529 ], [ 2.089765, 41.323513 ], [ 2.089744, 41.323507 ], [ 2.08972, 41.323564 ], [ 2.089714, 41.323577 ], [ 2.089688, 41.323638 ] ] ] } }
+]
+}

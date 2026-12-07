@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "425_296",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Enric Miralles (Palafolls, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.751704, 41.671807 ], [ 2.751784, 41.671716 ], [ 2.751793, 41.671705 ], [ 2.7515, 41.671695 ], [ 2.751499, 41.671708 ], [ 2.751495, 41.671798 ], [ 2.751496, 41.671801 ], [ 2.751681, 41.671806 ], [ 2.751704, 41.671807 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Enric Miralles (Palafolls, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.751493, 41.671807 ], [ 2.751495, 41.671807 ], [ 2.751496, 41.671801 ], [ 2.751495, 41.671798 ], [ 2.751499, 41.671708 ], [ 2.7515, 41.671695 ], [ 2.751279, 41.671687 ], [ 2.751214, 41.671734 ], [ 2.751214, 41.671737 ], [ 2.751216, 41.671832 ], [ 2.751369, 41.671831 ], [ 2.751369, 41.671829 ], [ 2.751368, 41.671804 ], [ 2.751493, 41.671807 ] ] ] } }
+]
+}

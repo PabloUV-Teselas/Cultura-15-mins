@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "323_173",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ MUSICAL VERNISSA", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.285903, 38.912292 ], [ -0.285877, 38.912298 ], [ -0.285863, 38.912264 ], [ -0.285891, 38.912259 ], [ -0.285903, 38.912292 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ MUSICAL VERNISSA", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.285804, 38.912314 ], [ -0.285739, 38.912329 ], [ -0.285719, 38.912275 ], [ -0.285784, 38.91226 ], [ -0.285804, 38.912314 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ MUSICAL VERNISSA", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.285728, 38.912174 ], [ -0.285739, 38.912203 ], [ -0.285696, 38.912213 ], [ -0.285685, 38.912183 ], [ -0.285728, 38.912174 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ MUSICAL VERNISSA", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.285891, 38.912259 ], [ -0.285863, 38.912264 ], [ -0.285877, 38.912298 ], [ -0.285804, 38.912314 ], [ -0.285784, 38.91226 ], [ -0.285719, 38.912275 ], [ -0.285696, 38.912213 ], [ -0.285739, 38.912203 ], [ -0.285728, 38.912174 ], [ -0.285818, 38.912155 ], [ -0.285828, 38.912184 ], [ -0.285862, 38.912177 ], [ -0.285891, 38.912259 ] ] ] } }
+]
+}

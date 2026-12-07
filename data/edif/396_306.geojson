@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "396_306",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Sala d'Actes Escola Diocesana de Navàs", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.881192, 41.899652 ], [ 1.88101, 41.899657 ], [ 1.881019, 41.899868 ], [ 1.881029, 41.900151 ], [ 1.88155, 41.900137 ], [ 1.881545, 41.900068 ], [ 1.881545, 41.900062 ], [ 1.881425, 41.900064 ], [ 1.881425, 41.900052 ], [ 1.881327, 41.900054 ], [ 1.881328, 41.900069 ], [ 1.881174, 41.900072 ], [ 1.88117, 41.899953 ], [ 1.881193, 41.899952 ], [ 1.88119, 41.899845 ], [ 1.881165, 41.899845 ], [ 1.881161, 41.899719 ], [ 1.881184, 41.899719 ], [ 1.881183, 41.899707 ], [ 1.881193, 41.899707 ], [ 1.881192, 41.899652 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala d'Actes Escola Diocesana de Navàs", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.881777, 41.900064 ], [ 1.881545, 41.900068 ], [ 1.88155, 41.900137 ], [ 1.882121, 41.900121 ], [ 1.882116, 41.900056 ], [ 1.881926, 41.90006 ], [ 1.881777, 41.900064 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala d'Actes Escola Diocesana de Navàs", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.881899, 41.899634 ], [ 1.881767, 41.899638 ], [ 1.881759, 41.899638 ], [ 1.881761, 41.899679 ], [ 1.881763, 41.89973 ], [ 1.881903, 41.899727 ], [ 1.881899, 41.899634 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala d'Actes Escola Diocesana de Navàs", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.881903, 41.899727 ], [ 1.881763, 41.89973 ], [ 1.881773, 41.899969 ], [ 1.881777, 41.900064 ], [ 1.881926, 41.90006 ], [ 1.881918, 41.899864 ], [ 1.881917, 41.899827 ], [ 1.88197, 41.899825 ], [ 1.881964, 41.899726 ], [ 1.881903, 41.899727 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala d'Actes Escola Diocesana de Navàs", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.882107, 41.899861 ], [ 1.88201, 41.899862 ], [ 1.881918, 41.899864 ], [ 1.881926, 41.90006 ], [ 1.882116, 41.900056 ], [ 1.882107, 41.899861 ] ] ] } }
+]
+}

@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "397_293",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca El Castell", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.91797, 41.607114 ], [ 1.91792, 41.607141 ], [ 1.917885, 41.60716 ], [ 1.917917, 41.607196 ], [ 1.918015, 41.607142 ], [ 1.918055, 41.607112 ], [ 1.918018, 41.607081 ], [ 1.918013, 41.607084 ], [ 1.91797, 41.607114 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca El Castell", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.918252, 41.60695 ], [ 1.918196, 41.606968 ], [ 1.918106, 41.606996 ], [ 1.918141, 41.60705 ], [ 1.918218, 41.607024 ], [ 1.918223, 41.607022 ], [ 1.918278, 41.607004 ], [ 1.918252, 41.60695 ] ] ] } }
+]
+}

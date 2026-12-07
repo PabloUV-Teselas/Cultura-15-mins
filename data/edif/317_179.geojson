@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "317_179",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ MUSICAL ENOVENSE", "fuente": "direccion", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.480715, 39.045267 ], [ -0.480702, 39.045274 ], [ -0.480654, 39.045301 ], [ -0.480604, 39.045329 ], [ -0.480534, 39.045364 ], [ -0.480444, 39.045284 ], [ -0.480488, 39.045266 ], [ -0.480529, 39.045235 ], [ -0.480574, 39.045205 ], [ -0.480613, 39.045179 ], [ -0.48062, 39.045185 ], [ -0.480708, 39.045262 ], [ -0.480715, 39.045267 ] ], [ [ -0.480634, 39.045261 ], [ -0.480608, 39.045237 ], [ -0.480554, 39.045273 ], [ -0.48058, 39.045297 ], [ -0.480634, 39.045261 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ MUSICAL ENOVENSE", "fuente": "direccion", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.48062, 39.045185 ], [ -0.480628, 39.045184 ], [ -0.480711, 39.045256 ], [ -0.480708, 39.045262 ], [ -0.48062, 39.045185 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ MUSICAL ENOVENSE", "fuente": "direccion", "niveles": "0", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.48058, 39.045297 ], [ -0.480554, 39.045273 ], [ -0.480608, 39.045237 ], [ -0.480634, 39.045261 ], [ -0.48058, 39.045297 ] ] ] } }
+]
+}

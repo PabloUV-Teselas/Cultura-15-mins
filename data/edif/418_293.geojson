@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "418_293",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "BOLI BLAU S.L.", "fuente": "direccion", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.540638, 41.60841 ], [ 2.540639, 41.608409 ], [ 2.540639, 41.608409 ], [ 2.540652, 41.608353 ], [ 2.540599, 41.60835 ], [ 2.540556, 41.608348 ], [ 2.540548, 41.608401 ], [ 2.540548, 41.608404 ], [ 2.540638, 41.608412 ], [ 2.540638, 41.60841 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "BOLI BLAU S.L.", "fuente": "direccion", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.540443, 41.608394 ], [ 2.540481, 41.608398 ], [ 2.540548, 41.608404 ], [ 2.540548, 41.608401 ], [ 2.540556, 41.608348 ], [ 2.540545, 41.608348 ], [ 2.540478, 41.608344 ], [ 2.540475, 41.608344 ], [ 2.54042, 41.608338 ], [ 2.54039, 41.608335 ], [ 2.540383, 41.608387 ], [ 2.540382, 41.608389 ], [ 2.540443, 41.608394 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Sant Martí (Arenys de Munt, Barcelona)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.54092, 41.61017 ], [ 2.54085, 41.610327 ], [ 2.540881, 41.610334 ], [ 2.540883, 41.61033 ], [ 2.540975, 41.610354 ], [ 2.540977, 41.61035 ], [ 2.541008, 41.610284 ], [ 2.541045, 41.610203 ], [ 2.541007, 41.610193 ], [ 2.54092, 41.61017 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Sant Martí (Arenys de Munt, Barcelona)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.540706, 41.610354 ], [ 2.540792, 41.610381 ], [ 2.540794, 41.610379 ], [ 2.540816, 41.610335 ], [ 2.54073, 41.61031 ], [ 2.540716, 41.610336 ], [ 2.540706, 41.610354 ] ] ] } }
+]
+}

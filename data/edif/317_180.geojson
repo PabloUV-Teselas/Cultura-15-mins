@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "317_180",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ CULTURAL MUSICAL SANT JOANET", "fuente": "cat_no_residencial", "niveles": "0,1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.486656, 39.07111 ], [ -0.486669, 39.071109 ], [ -0.486673, 39.071139 ], [ -0.486659, 39.07114 ], [ -0.486656, 39.07111 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ CULTURAL MUSICAL SANT JOANET", "fuente": "cat_no_residencial", "niveles": "0,1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.486649, 39.07105 ], [ -0.486663, 39.071049 ], [ -0.486666, 39.071083 ], [ -0.486653, 39.071083 ], [ -0.486649, 39.07105 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ CULTURAL MUSICAL SANT JOANET", "fuente": "cat_no_residencial", "niveles": "0,1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.486534, 39.071055 ], [ -0.486537, 39.071082 ], [ -0.486492, 39.071087 ], [ -0.48649, 39.071075 ], [ -0.486488, 39.071058 ], [ -0.486534, 39.071055 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ CULTURAL MUSICAL SANT JOANET", "fuente": "cat_no_residencial", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.48666, 39.071145 ], [ -0.486657, 39.071145 ], [ -0.486592, 39.071151 ], [ -0.486528, 39.071158 ], [ -0.48653, 39.07117 ], [ -0.486504, 39.071173 ], [ -0.486492, 39.071087 ], [ -0.486537, 39.071082 ], [ -0.486534, 39.071055 ], [ -0.486556, 39.071053 ], [ -0.48657, 39.071052 ], [ -0.486649, 39.071047 ], [ -0.486649, 39.07105 ], [ -0.486653, 39.071083 ], [ -0.486656, 39.07111 ], [ -0.486659, 39.07114 ], [ -0.48666, 39.071145 ] ] ] } }
+]
+}

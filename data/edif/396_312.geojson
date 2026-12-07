@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "396_312",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Centro de Interpretación de las Colonias Textiles", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.882001, 42.033305 ], [ 1.882027, 42.033337 ], [ 1.882059, 42.033377 ], [ 1.8821, 42.033378 ], [ 1.882196, 42.033381 ], [ 1.882185, 42.033307 ], [ 1.882001, 42.033305 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Centro de Interpretación de las Colonias Textiles", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.882119, 42.03341 ], [ 1.882098, 42.03342 ], [ 1.882099, 42.033421 ], [ 1.882154, 42.033479 ], [ 1.882206, 42.033452 ], [ 1.882201, 42.033412 ], [ 1.882121, 42.033413 ], [ 1.882121, 42.033413 ], [ 1.882119, 42.03341 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Centro de Interpretación de las Colonias Textiles", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.882027, 42.033337 ], [ 1.882017, 42.033341 ], [ 1.882057, 42.033391 ], [ 1.882067, 42.033387 ], [ 1.882059, 42.033377 ], [ 1.882027, 42.033337 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Centro de Interpretación de las Colonias Textiles", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.882059, 42.033377 ], [ 1.882067, 42.033387 ], [ 1.882067, 42.033387 ], [ 1.882098, 42.03342 ], [ 1.882119, 42.03341 ], [ 1.8821, 42.033378 ], [ 1.882059, 42.033377 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Centro de Interpretación de las Colonias Textiles", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.8821, 42.033378 ], [ 1.882119, 42.03341 ], [ 1.882121, 42.033413 ], [ 1.882121, 42.033413 ], [ 1.882201, 42.033412 ], [ 1.882198, 42.033396 ], [ 1.882196, 42.033381 ], [ 1.8821, 42.033378 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Local Del Blat", "fuente": "cat_cultural", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.881345, 42.033534 ], [ 1.881126, 42.033557 ], [ 1.881186, 42.033879 ], [ 1.881241, 42.033874 ], [ 1.881303, 42.033867 ], [ 1.881349, 42.033862 ], [ 1.881397, 42.033813 ], [ 1.881345, 42.033534 ] ] ] } }
+]
+}

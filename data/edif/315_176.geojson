@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "315_176",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT MUSICAL DE NOVETLE", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.546266, 38.980472 ], [ -0.546242, 38.980482 ], [ -0.546206, 38.980497 ], [ -0.546194, 38.980448 ], [ -0.54623, 38.980443 ], [ -0.546217, 38.980389 ], [ -0.546243, 38.980383 ], [ -0.546288, 38.980373 ], [ -0.546307, 38.980455 ], [ -0.546266, 38.980472 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT MUSICAL DE NOVETLE", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.546188, 38.980423 ], [ -0.546182, 38.980398 ], [ -0.546217, 38.980389 ], [ -0.546224, 38.980419 ], [ -0.546188, 38.980423 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Novetle, València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.547399, 38.98107 ], [ -0.547371, 38.981079 ], [ -0.547306, 38.980958 ], [ -0.547305, 38.980957 ], [ -0.54743, 38.980917 ], [ -0.547513, 38.98106 ], [ -0.547514, 38.981062 ], [ -0.547514, 38.981064 ], [ -0.547514, 38.981065 ], [ -0.547511, 38.981072 ], [ -0.547509, 38.981073 ], [ -0.547507, 38.981074 ], [ -0.547505, 38.981075 ], [ -0.547463, 38.981088 ], [ -0.547417, 38.981103 ], [ -0.547399, 38.981071 ], [ -0.547454, 38.981051 ], [ -0.547447, 38.981038 ], [ -0.547391, 38.981057 ], [ -0.547399, 38.98107 ] ] ] } }
+]
+}

@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "321_186",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Polinyà de Xúquer,  Valencia/València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.369619, 39.195476 ], [ -0.369577, 39.19548 ], [ -0.369569, 39.19548 ], [ -0.369544, 39.195482 ], [ -0.369526, 39.195484 ], [ -0.369521, 39.195441 ], [ -0.369475, 39.195443 ], [ -0.369481, 39.195487 ], [ -0.369432, 39.195491 ], [ -0.369423, 39.19541 ], [ -0.369448, 39.195408 ], [ -0.369465, 39.195407 ], [ -0.369487, 39.195406 ], [ -0.369519, 39.195404 ], [ -0.369524, 39.195404 ], [ -0.369527, 39.195432 ], [ -0.36954, 39.195442 ], [ -0.369559, 39.19544 ], [ -0.369555, 39.195402 ], [ -0.369562, 39.195401 ], [ -0.369609, 39.195398 ], [ -0.369612, 39.19542 ], [ -0.369615, 39.195447 ], [ -0.369619, 39.195476 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Polinyà de Xúquer,  Valencia/València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.369526, 39.195484 ], [ -0.369481, 39.195487 ], [ -0.369475, 39.195443 ], [ -0.369521, 39.195441 ], [ -0.369526, 39.195484 ] ] ] } }
+]
+}

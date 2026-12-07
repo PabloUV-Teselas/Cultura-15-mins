@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "303_206",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Chulilla,  Valencia/València)", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.891831, 39.655332 ], [ -0.891931, 39.655384 ], [ -0.891896, 39.655423 ], [ -0.891884, 39.655436 ], [ -0.891785, 39.655384 ], [ -0.891831, 39.655332 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Chulilla,  Valencia/València)", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.891726, 39.655278 ], [ -0.891831, 39.655332 ], [ -0.891785, 39.655384 ], [ -0.891682, 39.655329 ], [ -0.891726, 39.655278 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL LA LIRA DE CHULILLA", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.891622, 39.656078 ], [ -0.89161, 39.656068 ], [ -0.891708, 39.656002 ], [ -0.89173, 39.656021 ], [ -0.891732, 39.656023 ], [ -0.891637, 39.65609 ], [ -0.891622, 39.656078 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL LA LIRA DE CHULILLA", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.891622, 39.656078 ], [ -0.891637, 39.65609 ], [ -0.891621, 39.656101 ], [ -0.891582, 39.656122 ], [ -0.891581, 39.65612 ], [ -0.891576, 39.656098 ], [ -0.891622, 39.656078 ] ] ] } }
+]
+}

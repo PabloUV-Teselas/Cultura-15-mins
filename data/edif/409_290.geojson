@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "409_290",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Casal de Cultura", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.294427, 41.532709 ], [ 2.294421, 41.532672 ], [ 2.294313, 41.532682 ], [ 2.294321, 41.532728 ], [ 2.294237, 41.532736 ], [ 2.294251, 41.532816 ], [ 2.294326, 41.532808 ], [ 2.294314, 41.532735 ], [ 2.29433, 41.532734 ], [ 2.294327, 41.532718 ], [ 2.294427, 41.532709 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Casal de Cultura", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.294427, 41.532709 ], [ 2.294327, 41.532718 ], [ 2.29433, 41.532734 ], [ 2.294314, 41.532735 ], [ 2.294326, 41.532808 ], [ 2.294442, 41.532796 ], [ 2.294427, 41.532709 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Casal de Cultura de Vallromanes", "fuente": "cat_cultural", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.298882, 41.530888 ], [ 2.298862, 41.530904 ], [ 2.298943, 41.530965 ], [ 2.299125, 41.530829 ], [ 2.299085, 41.530797 ], [ 2.298923, 41.530919 ], [ 2.298882, 41.530888 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Casal de Cultura de Vallromanes", "fuente": "cat_cultural", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.298952, 41.530792 ], [ 2.298919, 41.530768 ], [ 2.298801, 41.530856 ], [ 2.298834, 41.530882 ], [ 2.298854, 41.530867 ], [ 2.298952, 41.530792 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Casal de Cultura de Vallromanes", "fuente": "cat_cultural", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.298797, 41.530721 ], [ 2.298579, 41.530826 ], [ 2.298743, 41.53095 ], [ 2.298834, 41.530882 ], [ 2.298801, 41.530856 ], [ 2.298919, 41.530768 ], [ 2.298952, 41.530792 ], [ 2.298985, 41.530767 ], [ 2.298875, 41.530683 ], [ 2.298797, 41.530721 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Casal de Cultura de Vallromanes", "fuente": "cat_cultural", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.298854, 41.530867 ], [ 2.298882, 41.530888 ], [ 2.298923, 41.530919 ], [ 2.299085, 41.530797 ], [ 2.299133, 41.530761 ], [ 2.299201, 41.530711 ], [ 2.299105, 41.530592 ], [ 2.298961, 41.530698 ], [ 2.298896, 41.530648 ], [ 2.298797, 41.530721 ], [ 2.298875, 41.530683 ], [ 2.298985, 41.530767 ], [ 2.298952, 41.530792 ], [ 2.298854, 41.530867 ] ] ] } }
+]
+}

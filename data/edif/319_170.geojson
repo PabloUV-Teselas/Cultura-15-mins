@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "319_170",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT MUSICAL BENIATJARENSE", "fuente": "cat_no_residencial", "niveles": "1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.417553, 38.847353 ], [ -0.417553, 38.847365 ], [ -0.41754, 38.847365 ], [ -0.417539, 38.847359 ], [ -0.417471, 38.847356 ], [ -0.417451, 38.847356 ], [ -0.417451, 38.847344 ], [ -0.417503, 38.847349 ], [ -0.417553, 38.847353 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT MUSICAL BENIATJARENSE", "fuente": "cat_no_residencial", "niveles": "1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.417453, 38.847308 ], [ -0.417506, 38.84731 ], [ -0.417503, 38.847349 ], [ -0.417451, 38.847344 ], [ -0.417453, 38.847308 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT MUSICAL BENIATJARENSE", "fuente": "cat_no_residencial", "niveles": "1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.41746, 38.847211 ], [ -0.417513, 38.847214 ], [ -0.417506, 38.84731 ], [ -0.417453, 38.847308 ], [ -0.41746, 38.847211 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT MUSICAL BENIATJARENSE", "fuente": "cat_no_residencial", "niveles": "1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.417471, 38.847356 ], [ -0.417539, 38.847359 ], [ -0.41754, 38.847365 ], [ -0.417533, 38.847476 ], [ -0.417453, 38.84746 ], [ -0.417471, 38.847356 ] ] ] } }
+]
+}

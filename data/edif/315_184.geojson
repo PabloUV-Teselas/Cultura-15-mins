@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "315_184",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "ASOCIACIÓN MUSICAL \"LA VILLA DE MASALAVÉS\"", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.523233, 39.140947 ], [ -0.523537, 39.140882 ], [ -0.523612, 39.141079 ], [ -0.523612, 39.141082 ], [ -0.523611, 39.141086 ], [ -0.523609, 39.141089 ], [ -0.523605, 39.141093 ], [ -0.523602, 39.141095 ], [ -0.5236, 39.141096 ], [ -0.523597, 39.141098 ], [ -0.523312, 39.141162 ], [ -0.523304, 39.141164 ], [ -0.523269, 39.14107 ], [ -0.52336, 39.14105 ], [ -0.52335, 39.141023 ], [ -0.523259, 39.141042 ], [ -0.523236, 39.140981 ], [ -0.523224, 39.140949 ], [ -0.523233, 39.140947 ] ], [ [ -0.523458, 39.141005 ], [ -0.523492, 39.140997 ], [ -0.52348, 39.140966 ], [ -0.523446, 39.140974 ], [ -0.523458, 39.141005 ] ], [ [ -0.523475, 39.141052 ], [ -0.523509, 39.141044 ], [ -0.523498, 39.141013 ], [ -0.523463, 39.141021 ], [ -0.523475, 39.141052 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Masalavés, València)", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.5211, 39.14062 ], [ -0.520931, 39.140634 ], [ -0.520924, 39.140586 ], [ -0.521094, 39.140574 ], [ -0.5211, 39.14062 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Masalavés, València)", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.5211, 39.14062 ], [ -0.521115, 39.140727 ], [ -0.520945, 39.140741 ], [ -0.520931, 39.140634 ], [ -0.5211, 39.14062 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Masalavés, València)", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.521094, 39.140574 ], [ -0.520924, 39.140586 ], [ -0.520912, 39.140498 ], [ -0.521081, 39.140484 ], [ -0.521094, 39.140574 ] ] ] } }
+]
+}

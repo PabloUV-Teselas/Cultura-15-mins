@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "424_296",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "LLIBRERIA MOMPIÓ", "fuente": "direccion", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.74939, 41.673327 ], [ 2.74953, 41.673335 ], [ 2.749536, 41.673269 ], [ 2.749503, 41.673266 ], [ 2.749397, 41.673262 ], [ 2.74939, 41.673327 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "LLIBRERIA MOMPIÓ", "fuente": "direccion", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.749388, 41.673345 ], [ 2.749343, 41.673341 ], [ 2.749337, 41.673379 ], [ 2.749385, 41.673381 ], [ 2.749388, 41.673345 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "LLIBRERIA MOMPIÓ", "fuente": "direccion", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.749385, 41.673381 ], [ 2.749526, 41.673389 ], [ 2.74953, 41.673335 ], [ 2.74939, 41.673327 ], [ 2.74939, 41.673329 ], [ 2.749388, 41.673345 ], [ 2.749385, 41.673381 ] ] ] } }
+]
+}

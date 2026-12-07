@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "389_283",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "HORTENSIA PASCUAL PASCUAL", "fuente": "direccion", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.689606, 41.369785 ], [ 1.689568, 41.369804 ], [ 1.689563, 41.369807 ], [ 1.689582, 41.369827 ], [ 1.689639, 41.369887 ], [ 1.689651, 41.369901 ], [ 1.689691, 41.369881 ], [ 1.689606, 41.369785 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "HORTENSIA PASCUAL PASCUAL", "fuente": "direccion", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.689691, 41.369881 ], [ 1.689651, 41.369901 ], [ 1.689723, 41.369978 ], [ 1.689732, 41.369974 ], [ 1.689838, 41.36992 ], [ 1.689802, 41.369881 ], [ 1.6898, 41.369879 ], [ 1.689727, 41.369916 ], [ 1.689693, 41.36988 ], [ 1.689691, 41.369881 ] ] ] } }
+]
+}

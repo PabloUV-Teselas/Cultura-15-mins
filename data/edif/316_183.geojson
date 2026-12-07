@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "316_183",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT MUSICAL DE BENIMUSLEM", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.49277, 39.13123 ], [ -0.492768, 39.131232 ], [ -0.492719, 39.131195 ], [ -0.492686, 39.13117 ], [ -0.492688, 39.131168 ], [ -0.492725, 39.131135 ], [ -0.492841, 39.131233 ], [ -0.492843, 39.131234 ], [ -0.492835, 39.13124 ], [ -0.492821, 39.131252 ], [ -0.492809, 39.131242 ], [ -0.492781, 39.13122 ], [ -0.49277, 39.13123 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT MUSICAL DE BENIMUSLEM", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.492809, 39.131264 ], [ -0.492795, 39.131253 ], [ -0.492796, 39.131253 ], [ -0.492809, 39.131242 ], [ -0.492821, 39.131252 ], [ -0.492809, 39.131264 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Benimuslem,  Valencia/València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.492892, 39.13148 ], [ -0.49288, 39.13149 ], [ -0.492785, 39.131437 ], [ -0.492801, 39.131425 ], [ -0.492892, 39.13148 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Benimuslem,  Valencia/València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.492787, 39.13156 ], [ -0.49275, 39.131588 ], [ -0.492691, 39.131553 ], [ -0.492651, 39.131581 ], [ -0.492648, 39.131583 ], [ -0.492639, 39.131573 ], [ -0.492624, 39.131556 ], [ -0.492668, 39.131523 ], [ -0.492675, 39.131518 ], [ -0.492691, 39.131506 ], [ -0.492694, 39.131505 ], [ -0.492787, 39.13156 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Benimuslem,  Valencia/València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.49288, 39.13149 ], [ -0.492845, 39.131516 ], [ -0.492824, 39.131532 ], [ -0.492787, 39.13156 ], [ -0.492694, 39.131505 ], [ -0.492785, 39.131437 ], [ -0.49288, 39.13149 ] ] ] } }
+]
+}

@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "315_208",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓ MUSICAL \"LA MELODIA\" D'OLOCAU", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.530911, 39.698967 ], [ -0.530865, 39.698975 ], [ -0.530828, 39.698979 ], [ -0.530818, 39.698947 ], [ -0.530806, 39.698949 ], [ -0.530792, 39.698952 ], [ -0.530785, 39.698937 ], [ -0.530768, 39.698901 ], [ -0.530796, 39.698894 ], [ -0.530843, 39.698884 ], [ -0.530879, 39.698876 ], [ -0.530884, 39.698878 ], [ -0.5309, 39.69893 ], [ -0.530911, 39.698967 ] ] ] } }
+]
+}

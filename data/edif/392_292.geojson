@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "392_292",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Verge de Montserrat (El Bruc, Barcelona)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.779789, 41.580985 ], [ 1.779843, 41.580997 ], [ 1.779884, 41.580977 ], [ 1.779955, 41.580688 ], [ 1.779936, 41.580662 ], [ 1.779878, 41.580653 ], [ 1.779789, 41.580985 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Verge de Montserrat (El Bruc, Barcelona)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.779602, 41.580854 ], [ 1.779644, 41.58086 ], [ 1.779664, 41.580791 ], [ 1.779621, 41.580783 ], [ 1.779612, 41.580816 ], [ 1.779602, 41.580854 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Verge de Montserrat (El Bruc, Barcelona)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.779621, 41.580783 ], [ 1.779664, 41.580791 ], [ 1.779734, 41.580801 ], [ 1.779757, 41.58072 ], [ 1.779642, 41.580703 ], [ 1.779621, 41.580783 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Verge de Montserrat (El Bruc, Barcelona)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.779642, 41.580703 ], [ 1.779757, 41.58072 ], [ 1.779734, 41.580801 ], [ 1.779707, 41.580896 ], [ 1.779714, 41.580897 ], [ 1.779695, 41.580963 ], [ 1.779789, 41.580985 ], [ 1.779878, 41.580653 ], [ 1.779664, 41.580621 ], [ 1.779664, 41.580622 ], [ 1.77965, 41.580675 ], [ 1.779642, 41.580703 ] ] ] } }
+]
+}

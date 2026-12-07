@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "412_290",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública (Cabrils, Barcelona) · Centre Cívic La Fàbrica", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.366228, 41.526254 ], [ 2.366194, 41.526263 ], [ 2.366219, 41.526314 ], [ 2.366252, 41.526305 ], [ 2.366228, 41.526254 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública (Cabrils, Barcelona) · Centre Cívic La Fàbrica", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.36642, 41.526596 ], [ 2.366442, 41.526645 ], [ 2.366626, 41.526592 ], [ 2.366689, 41.526576 ], [ 2.366667, 41.526529 ], [ 2.366549, 41.526561 ], [ 2.36642, 41.526596 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública (Cabrils, Barcelona) · Centre Cívic La Fàbrica", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.366228, 41.526254 ], [ 2.366252, 41.526305 ], [ 2.366361, 41.526534 ], [ 2.366393, 41.526603 ], [ 2.366399, 41.526602 ], [ 2.36642, 41.526596 ], [ 2.366549, 41.526561 ], [ 2.366384, 41.526213 ], [ 2.366228, 41.526254 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Escola Municipal de Música de Cabrils", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.367916, 41.526139 ], [ 2.367772, 41.52613 ], [ 2.367779, 41.526143 ], [ 2.367814, 41.526197 ], [ 2.367822, 41.526209 ], [ 2.367891, 41.526215 ], [ 2.367899, 41.526191 ], [ 2.367908, 41.526165 ], [ 2.367916, 41.526139 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Escola Municipal de Música de Cabrils", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.367891, 41.526215 ], [ 2.367822, 41.526209 ], [ 2.367856, 41.526264 ], [ 2.367877, 41.526258 ], [ 2.367891, 41.526215 ] ] ] } }
+]
+}

@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "313_183",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL DE TOUS", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.587059, 39.139198 ], [ -0.587026, 39.139263 ], [ -0.586976, 39.139249 ], [ -0.586973, 39.139249 ], [ -0.586951, 39.139241 ], [ -0.58697, 39.139206 ], [ -0.586958, 39.139202 ], [ -0.586974, 39.139173 ], [ -0.587006, 39.139182 ], [ -0.587059, 39.139198 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL DE TOUS", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.587266, 39.139261 ], [ -0.587246, 39.139301 ], [ -0.587207, 39.13938 ], [ -0.587159, 39.139366 ], [ -0.587188, 39.139303 ], [ -0.587199, 39.139306 ], [ -0.587227, 39.139249 ], [ -0.587266, 39.139261 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL DE TOUS", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.587171, 39.139232 ], [ -0.58714, 39.139297 ], [ -0.587038, 39.139267 ], [ -0.587026, 39.139263 ], [ -0.587059, 39.139198 ], [ -0.587171, 39.139232 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Tous,  Valencia/València)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.5856, 39.138811 ], [ -0.585565, 39.13888 ], [ -0.585528, 39.138869 ], [ -0.585563, 39.1388 ], [ -0.5856, 39.138811 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Tous,  Valencia/València)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.585456, 39.13871 ], [ -0.585428, 39.138768 ], [ -0.585438, 39.138771 ], [ -0.585408, 39.138832 ], [ -0.585354, 39.138816 ], [ -0.585412, 39.138697 ], [ -0.585456, 39.13871 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Tous,  Valencia/València)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.585651, 39.138826 ], [ -0.58565, 39.138827 ], [ -0.585679, 39.138836 ], [ -0.585646, 39.138904 ], [ -0.585616, 39.138896 ], [ -0.585565, 39.13888 ], [ -0.5856, 39.138811 ], [ -0.585651, 39.138826 ] ] ] } }
+]
+}

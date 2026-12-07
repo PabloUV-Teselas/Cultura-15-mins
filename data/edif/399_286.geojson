@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "399_286",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Sala de Conferències. Promoció Económica", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.972589, 41.449683 ], [ 1.972552, 41.44972 ], [ 1.972636, 41.449764 ], [ 1.97265, 41.449748 ], [ 1.972706, 41.449777 ], [ 1.97276, 41.449718 ], [ 1.972684, 41.449679 ], [ 1.972652, 41.449713 ], [ 1.972589, 41.449683 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala de Conferències. Promoció Económica", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.972723, 41.449538 ], [ 1.972697, 41.449525 ], [ 1.972563, 41.44967 ], [ 1.972589, 41.449683 ], [ 1.972652, 41.449713 ], [ 1.972684, 41.449679 ], [ 1.972766, 41.449589 ], [ 1.972783, 41.449568 ], [ 1.972723, 41.449538 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala de Conferències. Promoció Económica", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.972766, 41.449589 ], [ 1.972684, 41.449679 ], [ 1.97276, 41.449718 ], [ 1.972706, 41.449777 ], [ 1.972704, 41.449779 ], [ 1.972795, 41.449825 ], [ 1.972797, 41.449823 ], [ 1.972869, 41.449744 ], [ 1.972908, 41.449702 ], [ 1.972928, 41.449679 ], [ 1.972975, 41.449628 ], [ 1.972974, 41.449627 ], [ 1.97289, 41.449579 ], [ 1.972889, 41.44958 ], [ 1.972888, 41.449581 ], [ 1.972886, 41.449579 ], [ 1.97284, 41.449629 ], [ 1.972766, 41.449589 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala de Conferències. Promoció Económica", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.972757, 41.4495 ], [ 1.972723, 41.449538 ], [ 1.972783, 41.449568 ], [ 1.972766, 41.449589 ], [ 1.97284, 41.449629 ], [ 1.972886, 41.449579 ], [ 1.972834, 41.449549 ], [ 1.972838, 41.449546 ], [ 1.972757, 41.4495 ] ] ] } }
+]
+}

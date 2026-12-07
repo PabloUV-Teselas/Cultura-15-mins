@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "300_204",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL SANTA CECILIA DE CHERA", "fuente": "cat_cultural", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.974345, 39.591533 ], [ -0.974329, 39.591522 ], [ -0.974358, 39.591496 ], [ -0.974375, 39.591508 ], [ -0.974345, 39.591533 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL SANTA CECILIA DE CHERA", "fuente": "cat_cultural", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.974414, 39.591499 ], [ -0.974525, 39.591572 ], [ -0.974406, 39.591675 ], [ -0.974296, 39.591598 ], [ -0.974344, 39.591557 ], [ -0.974353, 39.591564 ], [ -0.974376, 39.591544 ], [ -0.974368, 39.591537 ], [ -0.974414, 39.591499 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "CENTRO DE DIVULGACIÓN CULTURAL. COLECCIÓN MUSEOGRÁFICA GEOLÓGICA", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.973072, 39.593716 ], [ -0.973166, 39.593659 ], [ -0.973233, 39.593724 ], [ -0.973062, 39.593829 ], [ -0.972993, 39.593764 ], [ -0.97304, 39.593735 ], [ -0.973067, 39.593762 ], [ -0.973099, 39.593742 ], [ -0.973072, 39.593716 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "CENTRO DE DIVULGACIÓN CULTURAL. COLECCIÓN MUSEOGRÁFICA GEOLÓGICA", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.973072, 39.593716 ], [ -0.973099, 39.593742 ], [ -0.973067, 39.593762 ], [ -0.97304, 39.593735 ], [ -0.973063, 39.593722 ], [ -0.973072, 39.593716 ] ] ] } }
+]
+}

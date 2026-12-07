@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "290_205",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓN MUSICAL \"LAS CUEVAS\"", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.280135, 39.620748 ], [ -1.280139, 39.62074 ], [ -1.280152, 39.620717 ], [ -1.280158, 39.620707 ], [ -1.280178, 39.620674 ], [ -1.280265, 39.620699 ], [ -1.280221, 39.620769 ], [ -1.280218, 39.620774 ], [ -1.280189, 39.620764 ], [ -1.280176, 39.620761 ], [ -1.280135, 39.620748 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓN MUSICAL \"LAS CUEVAS\"", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.28017, 39.620773 ], [ -1.280164, 39.620786 ], [ -1.280201, 39.6208 ], [ -1.28018, 39.620832 ], [ -1.280147, 39.620814 ], [ -1.280112, 39.620792 ], [ -1.280131, 39.620753 ], [ -1.280135, 39.620748 ], [ -1.280176, 39.620761 ], [ -1.28017, 39.620773 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGRUPACIÓN MUSICAL \"LAS CUEVAS\"", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.280176, 39.620761 ], [ -1.280189, 39.620764 ], [ -1.280183, 39.620777 ], [ -1.28017, 39.620773 ], [ -1.280176, 39.620761 ] ] ] } }
+]
+}

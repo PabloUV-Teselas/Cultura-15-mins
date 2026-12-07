@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "410_292",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Municipal (La Roca del Vallés, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.325256, 41.583453 ], [ 2.325217, 41.583485 ], [ 2.325264, 41.583516 ], [ 2.325273, 41.583508 ], [ 2.325301, 41.583527 ], [ 2.325351, 41.583484 ], [ 2.325349, 41.583483 ], [ 2.325372, 41.583464 ], [ 2.325346, 41.583447 ], [ 2.325329, 41.583436 ], [ 2.325305, 41.583457 ], [ 2.325275, 41.583437 ], [ 2.325256, 41.583453 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Municipal (La Roca del Vallés, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.325251, 41.583401 ], [ 2.325219, 41.583428 ], [ 2.325256, 41.583453 ], [ 2.325275, 41.583437 ], [ 2.325305, 41.583457 ], [ 2.325329, 41.583436 ], [ 2.325275, 41.583399 ], [ 2.325263, 41.583409 ], [ 2.325251, 41.583401 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Municipal (La Roca del Vallés, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.325343, 41.583376 ], [ 2.325309, 41.583353 ], [ 2.325251, 41.583401 ], [ 2.325263, 41.583409 ], [ 2.325275, 41.583399 ], [ 2.325291, 41.583386 ], [ 2.325313, 41.583401 ], [ 2.325343, 41.583376 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Municipal (La Roca del Vallés, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.325343, 41.583376 ], [ 2.325313, 41.583401 ], [ 2.325291, 41.583386 ], [ 2.325275, 41.583399 ], [ 2.325329, 41.583436 ], [ 2.325346, 41.583447 ], [ 2.325369, 41.583428 ], [ 2.325364, 41.583424 ], [ 2.325387, 41.583406 ], [ 2.325343, 41.583376 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Municipal (La Roca del Vallés, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.325369, 41.583428 ], [ 2.325346, 41.583447 ], [ 2.325372, 41.583464 ], [ 2.325376, 41.583461 ], [ 2.325395, 41.583445 ], [ 2.325369, 41.583428 ] ] ] } }
+]
+}

@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "316_182",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT UNIÓ MUSICAL D ALBERIC", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.517761, 39.117134 ], [ -0.517751, 39.117144 ], [ -0.517676, 39.117107 ], [ -0.517686, 39.117096 ], [ -0.517761, 39.117134 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT UNIÓ MUSICAL D ALBERIC", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.51783, 39.117118 ], [ -0.517787, 39.117161 ], [ -0.517751, 39.117144 ], [ -0.517761, 39.117134 ], [ -0.517776, 39.117117 ], [ -0.517699, 39.11708 ], [ -0.517686, 39.117096 ], [ -0.517676, 39.117107 ], [ -0.517626, 39.117082 ], [ -0.517596, 39.117067 ], [ -0.517553, 39.117037 ], [ -0.517521, 39.117016 ], [ -0.517593, 39.116967 ], [ -0.517632, 39.11699 ], [ -0.5178, 39.117087 ], [ -0.517794, 39.117094 ], [ -0.517792, 39.117105 ], [ -0.51783, 39.117118 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Alberic,  Valencia/València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.518313, 39.117091 ], [ -0.518266, 39.117061 ], [ -0.518248, 39.11705 ], [ -0.518197, 39.117017 ], [ -0.518315, 39.116917 ], [ -0.518345, 39.116936 ], [ -0.51842, 39.116985 ], [ -0.518394, 39.117015 ], [ -0.518378, 39.117032 ], [ -0.518321, 39.117096 ], [ -0.518313, 39.117091 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Alberic,  Valencia/València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.518315, 39.116917 ], [ -0.518197, 39.117017 ], [ -0.518101, 39.116957 ], [ -0.518221, 39.116856 ], [ -0.518254, 39.116878 ], [ -0.518272, 39.11689 ], [ -0.518312, 39.116915 ], [ -0.518315, 39.116917 ] ] ] } }
+]
+}

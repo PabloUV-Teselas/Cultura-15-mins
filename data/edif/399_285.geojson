@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "399_285",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Sala Pal·làdius", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.997628, 41.423909 ], [ 1.997696, 41.42392 ], [ 1.9977, 41.423905 ], [ 1.997632, 41.423895 ], [ 1.997628, 41.423909 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala Pal·làdius", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.997549, 41.423897 ], [ 1.997628, 41.423909 ], [ 1.997632, 41.423895 ], [ 1.9977, 41.423905 ], [ 1.997702, 41.423898 ], [ 1.997713, 41.423858 ], [ 1.997719, 41.42384 ], [ 1.997569, 41.423819 ], [ 1.997559, 41.423857 ], [ 1.997549, 41.423897 ] ] ] } }
+]
+}

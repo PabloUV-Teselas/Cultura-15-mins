@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "313_192",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "UNION MUSICAL LIRA REALENSE", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.60944, 39.338222 ], [ -0.609559, 39.338342 ], [ -0.609494, 39.338384 ], [ -0.609469, 39.338359 ], [ -0.609465, 39.338354 ], [ -0.609422, 39.338309 ], [ -0.60944, 39.338298 ], [ -0.609427, 39.338285 ], [ -0.609409, 39.338296 ], [ -0.609367, 39.338253 ], [ -0.609397, 39.33823 ], [ -0.609405, 39.338225 ], [ -0.60942, 39.338213 ], [ -0.60944, 39.338222 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNION MUSICAL LIRA REALENSE", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.609409, 39.338296 ], [ -0.609427, 39.338285 ], [ -0.60944, 39.338298 ], [ -0.609422, 39.338309 ], [ -0.609409, 39.338296 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNION MUSICAL LIRA REALENSE", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.609549, 39.33844 ], [ -0.609554, 39.338437 ], [ -0.609582, 39.338421 ], [ -0.609602, 39.338441 ], [ -0.609569, 39.33846 ], [ -0.609549, 39.33844 ] ] ] } }
+]
+}

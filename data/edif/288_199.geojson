@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "288_199",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "UNIÓN MUSICAL DE VENTA DEL MORO", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.359625, 39.484388 ], [ -1.359553, 39.484343 ], [ -1.359645, 39.484251 ], [ -1.359719, 39.484291 ], [ -1.359625, 39.484388 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Venta del Moro,  Valencia/València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.355747, 39.483734 ], [ -1.355628, 39.483685 ], [ -1.355648, 39.48366 ], [ -1.355678, 39.483625 ], [ -1.355748, 39.483653 ], [ -1.355788, 39.483669 ], [ -1.355747, 39.483734 ] ] ] } }
+]
+}

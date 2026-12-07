@@ -1,0 +1,14 @@
+{
+"type": "FeatureCollection",
+"name": "413_289",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "AGROBOTIGA CAL MAMÀ", "fuente": "cat_no_residencial", "niveles": "0,1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.406603, 41.523911 ], [ 2.406455, 41.523839 ], [ 2.406388, 41.523915 ], [ 2.40616, 41.524176 ], [ 2.406183, 41.524187 ], [ 2.406308, 41.524248 ], [ 2.406456, 41.524321 ], [ 2.406563, 41.524373 ], [ 2.406604, 41.524393 ], [ 2.406754, 41.524222 ], [ 2.406607, 41.524149 ], [ 2.406459, 41.524076 ], [ 2.406603, 41.523911 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGROBOTIGA CAL MAMÀ", "fuente": "cat_no_residencial", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.406459, 41.524076 ], [ 2.406607, 41.524149 ], [ 2.406679, 41.524066 ], [ 2.40675, 41.523984 ], [ 2.406709, 41.523964 ], [ 2.406603, 41.523911 ], [ 2.406459, 41.524076 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGROBOTIGA CAL MAMÀ", "fuente": "cat_no_residencial", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.406607, 41.524149 ], [ 2.406754, 41.524222 ], [ 2.406827, 41.524139 ], [ 2.406679, 41.524066 ], [ 2.406607, 41.524149 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "AGROBOTIGA CAL MAMÀ", "fuente": "cat_no_residencial", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.406679, 41.524066 ], [ 2.406827, 41.524139 ], [ 2.4069, 41.524057 ], [ 2.40675, 41.523984 ], [ 2.406679, 41.524066 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala Cultural Maria Roser Carrau", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.391028, 41.502804 ], [ 2.390929, 41.502919 ], [ 2.390974, 41.502941 ], [ 2.391071, 41.502827 ], [ 2.391072, 41.502825 ], [ 2.391028, 41.502804 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala Cultural Maria Roser Carrau", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.390752, 41.502919 ], [ 2.390752, 41.50292 ], [ 2.390702, 41.502896 ], [ 2.39063, 41.502981 ], [ 2.39063, 41.502982 ], [ 2.390632, 41.502983 ], [ 2.390849, 41.503087 ], [ 2.390974, 41.502941 ], [ 2.390929, 41.502919 ], [ 2.391028, 41.502804 ], [ 2.390963, 41.502773 ], [ 2.390813, 41.502948 ], [ 2.390752, 41.502919 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sala Cultural Maria Roser Carrau", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.390963, 41.502773 ], [ 2.390901, 41.502743 ], [ 2.390901, 41.502743 ], [ 2.390752, 41.502919 ], [ 2.390813, 41.502948 ], [ 2.390963, 41.502773 ] ] ] } }
+]
+}

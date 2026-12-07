@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "321_172",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Aielo de Rugat,  Valencia/València)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.343081, 38.881825 ], [ -0.343043, 38.881839 ], [ -0.342997, 38.881855 ], [ -0.342993, 38.881849 ], [ -0.342975, 38.881819 ], [ -0.342964, 38.8818 ], [ -0.342983, 38.881794 ], [ -0.342971, 38.881773 ], [ -0.343024, 38.881755 ], [ -0.343036, 38.881776 ], [ -0.34305, 38.881771 ], [ -0.343081, 38.881825 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓ MUSICAL MONTITXELVO", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.341851, 38.890164 ], [ -0.341751, 38.890113 ], [ -0.341733, 38.890104 ], [ -0.341732, 38.890106 ], [ -0.34169, 38.890092 ], [ -0.341708, 38.890072 ], [ -0.341741, 38.890035 ], [ -0.34181, 38.890064 ], [ -0.341836, 38.890075 ], [ -0.341901, 38.890102 ], [ -0.341851, 38.890164 ] ] ] } }
+]
+}

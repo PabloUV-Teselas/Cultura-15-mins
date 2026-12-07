@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "324_190",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal de El Perelló (Sueca,  Valencia/València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.276949, 39.276836 ], [ -0.276981, 39.276839 ], [ -0.276949, 39.277051 ], [ -0.27694, 39.27705 ], [ -0.276813, 39.277038 ], [ -0.276844, 39.276827 ], [ -0.276949, 39.276836 ] ] ] } }
+]
+}

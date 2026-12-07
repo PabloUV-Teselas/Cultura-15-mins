@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Cultura a 15 minutos</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="mapa"></div>
+  <div id="aviso">Cargando datos…</div>
+
+  <div id="controles">
+    <div class="cabecera">
+      <h1>Cultura a <span id="t-titulo">15</span> minutos</h1>
+      <button id="plegar" title="Plegar">–</button>
+    </div>
+    <div class="cuerpo">
+      <div class="ciudades">
+        <button data-ciudad="valencia" class="activo">València</button>
+        <button data-ciudad="barcelona">Barcelona</button>
+      </div>
+      <div class="perfiles">
+        <button data-v="1.4" class="activo">Media</button>
+        <button data-v="1.1">Infantil</button>
+        <button data-v="1.0">Persona mayor</button>
+        <button data-v="1.2">Con carga</button>
+        <button data-v="1.7">Rápido</button>
+      </div>
+
+      <label>Tiempo <span id="t-val">15 min</span></label>
+      <input type="range" id="t" min="5" max="20" step="1" value="15">
+
+      <label>Velocidad <span id="v-val">1.4 m/s (5.0 km/h)</span></label>
+      <input type="range" id="v" min="0.8" max="1.8" step="0.1" value="1.4">
+
+      <div class="leyenda">
+        <div class="barra"></div>
+        <div class="marcas">
+          <span>0 min</span><span id="l-mid">7.5 min</span><span id="l-max">15 min</span>
+        </div>
+      </div>
+      <p id="stats"></p>
+    </div>
+  </div>
+
+  <button id="btn-gps" title="Usar mi ubicación">📍</button>
+  <section id="panel">
+    <h2 id="titulo">Toca el mapa o activa tu ubicación</h2>
+    <ul id="lista"></ul>
+  </section>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

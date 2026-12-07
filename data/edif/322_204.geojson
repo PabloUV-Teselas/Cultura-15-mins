@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "322_204",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "REI EN JAUME", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.336707, 39.590471 ], [ -0.336678, 39.5905 ], [ -0.336661, 39.59049 ], [ -0.336636, 39.590474 ], [ -0.336665, 39.590446 ], [ -0.336707, 39.590471 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "REI EN JAUME", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.3367, 39.590343 ], [ -0.336672, 39.590372 ], [ -0.336642, 39.590403 ], [ -0.336606, 39.590381 ], [ -0.336662, 39.590321 ], [ -0.3367, 39.590343 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "REI EN JAUME", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.336642, 39.590403 ], [ -0.336637, 39.590409 ], [ -0.336597, 39.59045 ], [ -0.336547, 39.590419 ], [ -0.336587, 39.59037 ], [ -0.336606, 39.590381 ], [ -0.336642, 39.590403 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "REI EN JAUME", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.336874, 39.590417 ], [ -0.336813, 39.590478 ], [ -0.336705, 39.590415 ], [ -0.33672, 39.5904 ], [ -0.336672, 39.590372 ], [ -0.3367, 39.590343 ], [ -0.336703, 39.590341 ], [ -0.336821, 39.59041 ], [ -0.336835, 39.590395 ], [ -0.336874, 39.590417 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "REI EN JAUME", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.336637, 39.590409 ], [ -0.336678, 39.590432 ], [ -0.336665, 39.590446 ], [ -0.336636, 39.590474 ], [ -0.336606, 39.590455 ], [ -0.336597, 39.59045 ], [ -0.336637, 39.590409 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "REI EN JAUME", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.336813, 39.590478 ], [ -0.336812, 39.59048 ], [ -0.33678, 39.590512 ], [ -0.336778, 39.590514 ], [ -0.336707, 39.590471 ], [ -0.336665, 39.590446 ], [ -0.336678, 39.590432 ], [ -0.336637, 39.590409 ], [ -0.336642, 39.590403 ], [ -0.336672, 39.590372 ], [ -0.33672, 39.5904 ], [ -0.336705, 39.590415 ], [ -0.336813, 39.590478 ] ] ] } }
+]
+}

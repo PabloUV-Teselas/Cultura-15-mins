@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "412_295",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "PAPEROTS", "fuente": "direccion", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.360744, 41.642189 ], [ 2.360749, 41.642108 ], [ 2.360592, 41.642107 ], [ 2.360593, 41.642159 ], [ 2.360594, 41.642191 ], [ 2.360699, 41.642189 ], [ 2.360744, 41.642189 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "PAPEROTS", "fuente": "direccion", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.360526, 41.642191 ], [ 2.360549, 41.642191 ], [ 2.36059, 41.642191 ], [ 2.360594, 41.642191 ], [ 2.360593, 41.642159 ], [ 2.360592, 41.642107 ], [ 2.360388, 41.642105 ], [ 2.360388, 41.642134 ], [ 2.360389, 41.642193 ], [ 2.360526, 41.642191 ] ] ] } }
+]
+}

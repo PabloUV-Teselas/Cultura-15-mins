@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "315_209",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Olocau,  Valencia/València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.531474, 39.704549 ], [ -0.531474, 39.704572 ], [ -0.531475, 39.704581 ], [ -0.531416, 39.704583 ], [ -0.531417, 39.704585 ], [ -0.531367, 39.704587 ], [ -0.531367, 39.70459 ], [ -0.531308, 39.704592 ], [ -0.531276, 39.704594 ], [ -0.531274, 39.704568 ], [ -0.531271, 39.704533 ], [ -0.531402, 39.704527 ], [ -0.531403, 39.704548 ], [ -0.531474, 39.704549 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Olocau,  Valencia/València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.531402, 39.704527 ], [ -0.531402, 39.704496 ], [ -0.531529, 39.704493 ], [ -0.53153, 39.704528 ], [ -0.531531, 39.704548 ], [ -0.531474, 39.704549 ], [ -0.531403, 39.704548 ], [ -0.531402, 39.704527 ] ] ] } }
+]
+}

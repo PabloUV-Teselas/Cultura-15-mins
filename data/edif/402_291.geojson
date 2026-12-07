@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "402_291",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Caixa Sabadell (Sabadell, Barcelona). Biblioteca Ca N'Oriac", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.089223, 41.565379 ], [ 2.089217, 41.565377 ], [ 2.089173, 41.565364 ], [ 2.089168, 41.565362 ], [ 2.089133, 41.565352 ], [ 2.089118, 41.565379 ], [ 2.089166, 41.565394 ], [ 2.089157, 41.565411 ], [ 2.089177, 41.565417 ], [ 2.089213, 41.565427 ], [ 2.089257, 41.56544 ], [ 2.089285, 41.565449 ], [ 2.089299, 41.565453 ], [ 2.089305, 41.565454 ], [ 2.089317, 41.565431 ], [ 2.089328, 41.56541 ], [ 2.08932, 41.565408 ], [ 2.089266, 41.565392 ], [ 2.089257, 41.565389 ], [ 2.089245, 41.565412 ], [ 2.089212, 41.565402 ], [ 2.089223, 41.565379 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Caixa Sabadell (Sabadell, Barcelona). Biblioteca Ca N'Oriac", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.089223, 41.565379 ], [ 2.089212, 41.565402 ], [ 2.089245, 41.565412 ], [ 2.089257, 41.565389 ], [ 2.089227, 41.56538 ], [ 2.089223, 41.565379 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Caixa Sabadell (Sabadell, Barcelona). Biblioteca Ca N'Oriac", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.089317, 41.565431 ], [ 2.089305, 41.565454 ], [ 2.089309, 41.565456 ], [ 2.089313, 41.565457 ], [ 2.089321, 41.565459 ], [ 2.089334, 41.565436 ], [ 2.089317, 41.565431 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Caixa Sabadell (Sabadell, Barcelona). Biblioteca Ca N'Oriac", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.08915, 41.565408 ], [ 2.089157, 41.565411 ], [ 2.089166, 41.565394 ], [ 2.089118, 41.565379 ], [ 2.089109, 41.565396 ], [ 2.089109, 41.565396 ], [ 2.089124, 41.565401 ], [ 2.08915, 41.565408 ] ] ] } }
+]
+}

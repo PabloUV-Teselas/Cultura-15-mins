@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "312_178",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Estubeny,  Valencia/València)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.624275, 39.017142 ], [ -0.624264, 39.017148 ], [ -0.624249, 39.017156 ], [ -0.624228, 39.017136 ], [ -0.624188, 39.017098 ], [ -0.624224, 39.01708 ], [ -0.624265, 39.017129 ], [ -0.624275, 39.017142 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Estubeny,  Valencia/València)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.624344, 39.017107 ], [ -0.624275, 39.017142 ], [ -0.624265, 39.017129 ], [ -0.624224, 39.01708 ], [ -0.624267, 39.017059 ], [ -0.624292, 39.017047 ], [ -0.624309, 39.017067 ], [ -0.624344, 39.017107 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Estubeny,  Valencia/València)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.624388, 39.017131 ], [ -0.624361, 39.017099 ], [ -0.624327, 39.017058 ], [ -0.624563, 39.016935 ], [ -0.624624, 39.017009 ], [ -0.624564, 39.01704 ], [ -0.624547, 39.017019 ], [ -0.624428, 39.017079 ], [ -0.624446, 39.017102 ], [ -0.624388, 39.017131 ] ] ] } }
+]
+}

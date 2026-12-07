@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "326_175",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "UNIÓ MUSICAL DE REAL DE GANDÍA", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.192617, 38.94847 ], [ -0.192714, 38.948515 ], [ -0.192816, 38.948561 ], [ -0.192751, 38.948672 ], [ -0.19268, 38.948794 ], [ -0.192637, 38.948777 ], [ -0.19259, 38.948758 ], [ -0.192574, 38.948752 ], [ -0.192548, 38.948741 ], [ -0.192503, 38.948722 ], [ -0.192476, 38.948711 ], [ -0.192617, 38.94847 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓ MUSICAL DE REAL DE GANDÍA", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.192252, 38.948278 ], [ -0.192306, 38.948302 ], [ -0.192275, 38.948343 ], [ -0.192222, 38.948318 ], [ -0.192252, 38.948278 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓ MUSICAL DE REAL DE GANDÍA", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.192306, 38.948302 ], [ -0.19241, 38.948347 ], [ -0.192373, 38.9484 ], [ -0.192277, 38.948358 ], [ -0.19219, 38.94848 ], [ -0.192258, 38.94851 ], [ -0.192219, 38.948564 ], [ -0.192028, 38.94848 ], [ -0.192192, 38.948252 ], [ -0.192252, 38.948278 ], [ -0.192222, 38.948318 ], [ -0.192275, 38.948343 ], [ -0.192306, 38.948302 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓ MUSICAL DE REAL DE GANDÍA", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.192373, 38.9484 ], [ -0.192584, 38.948493 ], [ -0.192552, 38.948537 ], [ -0.192565, 38.948543 ], [ -0.19254, 38.948579 ], [ -0.192526, 38.948573 ], [ -0.192496, 38.948614 ], [ -0.192365, 38.948557 ], [ -0.192327, 38.948611 ], [ -0.192219, 38.948564 ], [ -0.192258, 38.94851 ], [ -0.19219, 38.94848 ], [ -0.192277, 38.948358 ], [ -0.192373, 38.9484 ] ] ] } }
+]
+}

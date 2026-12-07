@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "395_312",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "LIBRERIA GUINO", "fuente": "direccion", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.879866, 42.033921 ], [ 1.879856, 42.034023 ], [ 1.880064, 42.034034 ], [ 1.880074, 42.033932 ], [ 1.879866, 42.033921 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "LIBRERIA GUINO", "fuente": "direccion", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.879839, 42.033919 ], [ 1.879833, 42.033965 ], [ 1.879826, 42.033964 ], [ 1.879819, 42.03402 ], [ 1.879851, 42.034023 ], [ 1.879854, 42.034023 ], [ 1.879856, 42.034023 ], [ 1.879866, 42.033921 ], [ 1.879839, 42.033919 ] ] ] } }
+]
+}

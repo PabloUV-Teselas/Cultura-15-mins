@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "403_293",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "CANTURRI ISERTE S.L.", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.093322, 41.609226 ], [ 2.09326, 41.609264 ], [ 2.093289, 41.609291 ], [ 2.093351, 41.609254 ], [ 2.093322, 41.609226 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "CANTURRI ISERTE S.L.", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.093351, 41.609254 ], [ 2.093289, 41.609291 ], [ 2.09335, 41.609348 ], [ 2.093377, 41.609332 ], [ 2.093371, 41.609325 ], [ 2.093383, 41.609318 ], [ 2.09339, 41.609324 ], [ 2.093411, 41.609311 ], [ 2.093412, 41.609311 ], [ 2.093351, 41.609254 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "CANTURRI ISERTE S.L.", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.09339, 41.609324 ], [ 2.093383, 41.609318 ], [ 2.093371, 41.609325 ], [ 2.093377, 41.609332 ], [ 2.09339, 41.609324 ] ] ] } }
+]
+}

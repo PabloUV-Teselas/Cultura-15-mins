@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "409_296",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Teatre de Garriga, La\r\r\n El Patronat", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.288397, 41.679265 ], [ 2.288387, 41.67944 ], [ 2.288593, 41.67945 ], [ 2.288593, 41.67944 ], [ 2.28868, 41.679444 ], [ 2.2887, 41.679264 ], [ 2.288555, 41.679254 ], [ 2.288552, 41.679271 ], [ 2.288469, 41.679268 ], [ 2.288397, 41.679265 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Teatre de Garriga, La\r\r\n El Patronat", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.288397, 41.679265 ], [ 2.288305, 41.679262 ], [ 2.288306, 41.679321 ], [ 2.288295, 41.679391 ], [ 2.288293, 41.679418 ], [ 2.28828, 41.679418 ], [ 2.288278, 41.679447 ], [ 2.288286, 41.679458 ], [ 2.288359, 41.679461 ], [ 2.288386, 41.679456 ], [ 2.288387, 41.67944 ], [ 2.288397, 41.679265 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Teatre de Garriga, La\r\r\n El Patronat", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.288471, 41.679221 ], [ 2.288469, 41.679268 ], [ 2.288552, 41.679271 ], [ 2.288555, 41.679254 ], [ 2.2887, 41.679264 ], [ 2.288705, 41.679217 ], [ 2.288473, 41.679207 ], [ 2.288471, 41.679221 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Teatre de Garriga, La\r\r\n El Patronat", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.288471, 41.679221 ], [ 2.288401, 41.679218 ], [ 2.288397, 41.679265 ], [ 2.288469, 41.679268 ], [ 2.288471, 41.679221 ] ] ] } }
+]
+}

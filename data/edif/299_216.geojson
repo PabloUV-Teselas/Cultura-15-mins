@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "299_216",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "MUSEO PALEONTOLÓGICO SANTA BÁRBARA (MUPAL)", "fuente": "edificio_por_tipo", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.014783, 39.877005 ], [ -1.014773, 39.877007 ], [ -1.014688, 39.877015 ], [ -1.014673, 39.876941 ], [ -1.014659, 39.876883 ], [ -1.0147, 39.876879 ], [ -1.014734, 39.876876 ], [ -1.014753, 39.876875 ], [ -1.014783, 39.877005 ] ] ] } }
+]
+}

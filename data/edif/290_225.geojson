@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "290_225",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL DE ADEMUZ", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.284105, 40.065335 ], [ -1.284147, 40.065371 ], [ -1.284057, 40.065434 ], [ -1.284015, 40.065398 ], [ -1.284105, 40.065335 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL DE ADEMUZ", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.284063, 40.0653 ], [ -1.284076, 40.065311 ], [ -1.284105, 40.065335 ], [ -1.284015, 40.065398 ], [ -1.283931, 40.065328 ], [ -1.283991, 40.065285 ], [ -1.284033, 40.065321 ], [ -1.284063, 40.0653 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL DE ADEMUZ", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.284021, 40.065265 ], [ -1.284024, 40.065268 ], [ -1.284029, 40.065272 ], [ -1.284063, 40.0653 ], [ -1.284033, 40.065321 ], [ -1.283991, 40.065285 ], [ -1.284021, 40.065265 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sociedad Musical de Ademuz", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.285871, 40.064004 ], [ -1.28596, 40.064017 ], [ -1.285918, 40.064063 ], [ -1.285854, 40.064047 ], [ -1.285871, 40.064004 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sociedad Musical de Ademuz", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.285654, 40.063933 ], [ -1.28566, 40.063934 ], [ -1.285798, 40.063946 ], [ -1.285812, 40.063948 ], [ -1.285873, 40.063958 ], [ -1.285871, 40.064004 ], [ -1.285854, 40.064047 ], [ -1.285849, 40.064062 ], [ -1.285655, 40.064023 ], [ -1.285655, 40.064007 ], [ -1.285808, 40.064028 ], [ -1.285819, 40.063973 ], [ -1.285653, 40.063952 ], [ -1.285654, 40.063933 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Sociedad Musical de Ademuz", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.285653, 40.063952 ], [ -1.285819, 40.063973 ], [ -1.285808, 40.064028 ], [ -1.285655, 40.064007 ], [ -1.285654, 40.063985 ], [ -1.285653, 40.063952 ] ] ] } }
+]
+}

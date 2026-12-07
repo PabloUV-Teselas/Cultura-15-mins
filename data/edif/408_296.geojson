@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "408_296",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Josep Badia i Moret (L'Ametlla del Vallés, Barcelona) · Sala Teatre Municipal de l'Ametlla", "fuente": "cat_no_residencial / edificio_por_tipo", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.261983, 41.670645 ], [ 2.262023, 41.670663 ], [ 2.262059, 41.670618 ], [ 2.262018, 41.670598 ], [ 2.261983, 41.670645 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Josep Badia i Moret (L'Ametlla del Vallés, Barcelona) · Sala Teatre Municipal de l'Ametlla", "fuente": "cat_no_residencial / edificio_por_tipo", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.262094, 41.670694 ], [ 2.262175, 41.67073 ], [ 2.262205, 41.670695 ], [ 2.262205, 41.670694 ], [ 2.262203, 41.670688 ], [ 2.262148, 41.670662 ], [ 2.262131, 41.670653 ], [ 2.262094, 41.670694 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Josep Badia i Moret (L'Ametlla del Vallés, Barcelona) · Sala Teatre Municipal de l'Ametlla", "fuente": "cat_no_residencial / edificio_por_tipo", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.262023, 41.670663 ], [ 2.262094, 41.670694 ], [ 2.262131, 41.670653 ], [ 2.26213, 41.670652 ], [ 2.262096, 41.670636 ], [ 2.262059, 41.670618 ], [ 2.262023, 41.670663 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Josep Badia i Moret (L'Ametlla del Vallés, Barcelona) · Sala Teatre Municipal de l'Ametlla", "fuente": "cat_no_residencial / edificio_por_tipo", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.262096, 41.670636 ], [ 2.26213, 41.670652 ], [ 2.262131, 41.670653 ], [ 2.262148, 41.670662 ], [ 2.262162, 41.670647 ], [ 2.262109, 41.670621 ], [ 2.262096, 41.670636 ] ] ] } }
+]
+}

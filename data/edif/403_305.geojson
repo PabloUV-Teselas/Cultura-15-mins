@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "403_305",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Local Social El cine de Estany", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.112649, 41.867753 ], [ 2.112566, 41.867735 ], [ 2.112543, 41.867794 ], [ 2.112494, 41.86792 ], [ 2.112538, 41.867938 ], [ 2.112606, 41.86784 ], [ 2.112803, 41.867917 ], [ 2.112783, 41.867945 ], [ 2.112813, 41.867956 ], [ 2.11286, 41.867889 ], [ 2.112618, 41.867796 ], [ 2.112649, 41.867753 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Local Social El cine de Estany", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.112538, 41.867938 ], [ 2.112535, 41.867942 ], [ 2.112733, 41.868017 ], [ 2.112752, 41.867989 ], [ 2.112782, 41.868001 ], [ 2.112813, 41.867956 ], [ 2.112783, 41.867945 ], [ 2.112803, 41.867917 ], [ 2.112606, 41.86784 ], [ 2.112538, 41.867938 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Local Social El cine de Estany", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.112782, 41.868001 ], [ 2.112752, 41.867989 ], [ 2.112733, 41.868017 ], [ 2.112762, 41.868029 ], [ 2.112782, 41.868001 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Abat Berenguer de Riudeperes (L'Estany, Barcelona)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 2.112069, 41.869007 ], [ 2.112017, 41.869054 ], [ 2.112091, 41.869092 ], [ 2.112129, 41.86904 ], [ 2.112073, 41.86901 ], [ 2.112069, 41.869007 ] ] ] } }
+]
+}

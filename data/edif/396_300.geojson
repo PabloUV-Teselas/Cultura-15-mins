@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "396_300",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Sant Valentí (Navarcles, Barcelona)", "fuente": "cat_no_residencial", "niveles": "0,1,2", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.903784, 41.750617 ], [ 1.903586, 41.750545 ], [ 1.903582, 41.75055 ], [ 1.903499, 41.750635 ], [ 1.903592, 41.750801 ], [ 1.903651, 41.750782 ], [ 1.903711, 41.750763 ], [ 1.9037, 41.750745 ], [ 1.903784, 41.750617 ] ] ] } }
+]
+}

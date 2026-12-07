@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "289_228",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Castielfabib,  Valencia/València)", "fuente": "cat_cultural", "niveles": "0,1,2", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.303769, 40.130858 ], [ -1.303887, 40.130889 ], [ -1.303867, 40.130937 ], [ -1.303817, 40.130926 ], [ -1.303794, 40.130921 ], [ -1.303754, 40.130913 ], [ -1.303768, 40.130859 ], [ -1.303769, 40.130858 ] ] ] } }
+]
+}

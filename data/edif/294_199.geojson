@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "294_199",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal San Antonio (Requena,  Valencia/València)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.153553, 39.495302 ], [ -1.153494, 39.495331 ], [ -1.153454, 39.495286 ], [ -1.1535, 39.495263 ], [ -1.153516, 39.495256 ], [ -1.153553, 39.495302 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal San Antonio (Requena,  Valencia/València)", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.153575, 39.495227 ], [ -1.153613, 39.495273 ], [ -1.153553, 39.495302 ], [ -1.153516, 39.495256 ], [ -1.153522, 39.495252 ], [ -1.153554, 39.495237 ], [ -1.153575, 39.495227 ] ] ] } }
+]
+}

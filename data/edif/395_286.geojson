@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "395_286",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Jaume Vila i Pascual (Gelida, Barcelona)", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.862907, 41.440265 ], [ 1.862787, 41.440286 ], [ 1.862823, 41.440384 ], [ 1.862936, 41.440364 ], [ 1.862938, 41.440364 ], [ 1.862907, 41.440265 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Jaume Vila i Pascual (Gelida, Barcelona)", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.862902, 41.440251 ], [ 1.862896, 41.440233 ], [ 1.862894, 41.440233 ], [ 1.862836, 41.440243 ], [ 1.862776, 41.440254 ], [ 1.862782, 41.440272 ], [ 1.862902, 41.440251 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Jaume Vila i Pascual (Gelida, Barcelona)", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.862902, 41.440251 ], [ 1.862782, 41.440272 ], [ 1.862787, 41.440286 ], [ 1.862907, 41.440265 ], [ 1.862902, 41.440251 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Jaume Vila i Pascual (Gelida, Barcelona)", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.862894, 41.440233 ], [ 1.862896, 41.440233 ], [ 1.862891, 41.440215 ], [ 1.862869, 41.44015 ], [ 1.862867, 41.440151 ], [ 1.862748, 41.440169 ], [ 1.862747, 41.440169 ], [ 1.862758, 41.440225 ], [ 1.862772, 41.440247 ], [ 1.862774, 41.44025 ], [ 1.862776, 41.440254 ], [ 1.862836, 41.440243 ], [ 1.862894, 41.440233 ] ] ] } }
+]
+}

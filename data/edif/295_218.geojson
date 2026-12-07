@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "295_218",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "UNIÓN MUSICAL SANTA CATALINA DE ARAS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.132487, 39.924479 ], [ -1.132489, 39.924484 ], [ -1.132492, 39.924488 ], [ -1.132505, 39.924514 ], [ -1.132466, 39.92453 ], [ -1.132421, 39.924549 ], [ -1.132339, 39.924583 ], [ -1.132286, 39.924519 ], [ -1.132405, 39.924456 ], [ -1.132422, 39.924476 ], [ -1.132441, 39.9245 ], [ -1.132487, 39.924479 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓN MUSICAL SANTA CATALINA DE ARAS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.132472, 39.924453 ], [ -1.132483, 39.924473 ], [ -1.132487, 39.924479 ], [ -1.132441, 39.9245 ], [ -1.132422, 39.924476 ], [ -1.132472, 39.924453 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓN MUSICAL SANTA CATALINA DE ARAS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.132405, 39.924456 ], [ -1.132441, 39.924437 ], [ -1.132461, 39.924426 ], [ -1.132468, 39.924446 ], [ -1.132472, 39.924453 ], [ -1.132422, 39.924476 ], [ -1.132405, 39.924456 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓN MUSICAL SANTA CATALINA DE ARAS", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.132286, 39.924519 ], [ -1.132339, 39.924583 ], [ -1.132333, 39.924586 ], [ -1.13228, 39.924522 ], [ -1.132286, 39.924519 ] ] ] } }
+]
+}

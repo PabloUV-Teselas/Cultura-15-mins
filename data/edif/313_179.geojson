@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "313_179",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Sellent,  Valencia/València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.587316, 39.031596 ], [ -0.587282, 39.031643 ], [ -0.587274, 39.031655 ], [ -0.58727, 39.031653 ], [ -0.587227, 39.031634 ], [ -0.587223, 39.031632 ], [ -0.587264, 39.031575 ], [ -0.587316, 39.031596 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Sellent,  Valencia/València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.587451, 39.031652 ], [ -0.58741, 39.031711 ], [ -0.587277, 39.031656 ], [ -0.587274, 39.031655 ], [ -0.587282, 39.031643 ], [ -0.587316, 39.031596 ], [ -0.587451, 39.031652 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIEDAD MUSICAL SELLENT", "fuente": "cat_no_residencial", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.586351, 39.030708 ], [ -0.586325, 39.030686 ], [ -0.586312, 39.030674 ], [ -0.58632, 39.030668 ], [ -0.586372, 39.030632 ], [ -0.586348, 39.030605 ], [ -0.586341, 39.030592 ], [ -0.586546, 39.030544 ], [ -0.586617, 39.030529 ], [ -0.586634, 39.030551 ], [ -0.58658, 39.030581 ], [ -0.586555, 39.030595 ], [ -0.586528, 39.03061 ], [ -0.586511, 39.03062 ], [ -0.586511, 39.03062 ], [ -0.586473, 39.030642 ], [ -0.586421, 39.030671 ], [ -0.586411, 39.030664 ], [ -0.586351, 39.030708 ] ] ] } }
+]
+}

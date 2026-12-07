@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "388_281",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "ANTONIA RIFA XIFRE", "fuente": "direccion", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.664225, 41.32256 ], [ 1.664319, 41.322618 ], [ 1.664441, 41.322516 ], [ 1.664452, 41.322506 ], [ 1.664427, 41.322492 ], [ 1.664353, 41.322452 ], [ 1.664262, 41.322529 ], [ 1.664225, 41.32256 ] ] ] } }
+]
+}

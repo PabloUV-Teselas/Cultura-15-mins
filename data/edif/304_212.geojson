@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "304_212",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Higueruelas,  Valencia/València)", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.862956, 39.788636 ], [ -0.862913, 39.788535 ], [ -0.863037, 39.788504 ], [ -0.863057, 39.78855 ], [ -0.863039, 39.788555 ], [ -0.863063, 39.788611 ], [ -0.863039, 39.788617 ], [ -0.863038, 39.788638 ], [ -0.862956, 39.788636 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Higueruelas,  Valencia/València)", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.862873, 39.789116 ], [ -0.863028, 39.789139 ], [ -0.862984, 39.789308 ], [ -0.862829, 39.789287 ], [ -0.862873, 39.789116 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓN MUSICAL DE HIGUERUELAS", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.862556, 39.789459 ], [ -0.862579, 39.78943 ], [ -0.862684, 39.789481 ], [ -0.862647, 39.789575 ], [ -0.862643, 39.789585 ], [ -0.86263, 39.78962 ], [ -0.862485, 39.789614 ], [ -0.862439, 39.789612 ], [ -0.862466, 39.789576 ], [ -0.86247, 39.789571 ], [ -0.862487, 39.789549 ], [ -0.862525, 39.789499 ], [ -0.862556, 39.789459 ] ] ] } }
+]
+}

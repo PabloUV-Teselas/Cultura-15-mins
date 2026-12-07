@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "312_181",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Sumacarcer,  Valencia/València) · Auditori Municipal de Sumacarcer", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.629286, 39.094573 ], [ -0.629289, 39.094574 ], [ -0.629343, 39.094583 ], [ -0.629338, 39.094614 ], [ -0.629332, 39.09465 ], [ -0.629327, 39.094678 ], [ -0.629318, 39.094728 ], [ -0.629272, 39.094724 ], [ -0.629248, 39.094722 ], [ -0.629244, 39.094721 ], [ -0.62925, 39.094702 ], [ -0.629286, 39.094573 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Sumacarcer,  Valencia/València) · Auditori Municipal de Sumacarcer", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.629147, 39.094534 ], [ -0.629204, 39.094546 ], [ -0.6292, 39.094557 ], [ -0.629252, 39.094567 ], [ -0.629271, 39.09457 ], [ -0.629286, 39.094573 ], [ -0.62925, 39.094702 ], [ -0.629103, 39.094677 ], [ -0.629147, 39.094534 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal (Sumacarcer,  Valencia/València) · Auditori Municipal de Sumacarcer", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.629076, 39.094691 ], [ -0.629069, 39.094697 ], [ -0.628861, 39.094657 ], [ -0.628892, 39.094549 ], [ -0.628893, 39.094542 ], [ -0.628913, 39.094485 ], [ -0.629022, 39.094507 ], [ -0.629066, 39.094516 ], [ -0.629145, 39.094532 ], [ -0.629147, 39.094532 ], [ -0.629147, 39.094534 ], [ -0.629103, 39.094677 ], [ -0.629097, 39.094695 ], [ -0.629076, 39.094691 ] ], [ [ -0.629075, 39.094561 ], [ -0.628952, 39.094533 ], [ -0.628931, 39.094606 ], [ -0.629053, 39.094632 ], [ -0.629075, 39.094561 ] ] ] } }
+]
+}

@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "322_191",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT INSTRUCTIU MUSICAL DE EL PALMAR", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.317893, 39.31184 ], [ -0.317756, 39.311845 ], [ -0.317756, 39.311844 ], [ -0.317756, 39.31174 ], [ -0.317756, 39.311738 ], [ -0.317844, 39.311744 ], [ -0.317853, 39.311644 ], [ -0.318207, 39.311661 ], [ -0.318195, 39.311782 ], [ -0.318192, 39.311814 ], [ -0.318191, 39.311829 ], [ -0.318176, 39.31183 ], [ -0.318037, 39.311835 ], [ -0.317893, 39.31184 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "SOCIETAT INSTRUCTIU MUSICAL DE EL PALMAR", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.317756, 39.311738 ], [ -0.317756, 39.311637 ], [ -0.317853, 39.311644 ], [ -0.317853, 39.311644 ], [ -0.317844, 39.311744 ], [ -0.317756, 39.311738 ] ] ] } }
+]
+}

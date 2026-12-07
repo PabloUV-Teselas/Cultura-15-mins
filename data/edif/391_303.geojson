@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "391_303",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "LA CANTINA", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.751661, 41.830879 ], [ 1.751689, 41.830904 ], [ 1.751744, 41.830868 ], [ 1.751775, 41.830895 ], [ 1.751799, 41.830878 ], [ 1.751741, 41.830828 ], [ 1.751661, 41.830879 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "LA CANTINA", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.751689, 41.830904 ], [ 1.751772, 41.830976 ], [ 1.751852, 41.830925 ], [ 1.751799, 41.830878 ], [ 1.751775, 41.830895 ], [ 1.751744, 41.830868 ], [ 1.751689, 41.830904 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "LA CANTINA", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.751856, 41.830928 ], [ 1.751852, 41.830925 ], [ 1.751772, 41.830976 ], [ 1.751777, 41.830981 ], [ 1.75183, 41.830945 ], [ 1.751856, 41.830928 ] ] ] } }
+]
+}

@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "290_202",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "ASOCIACIÓN CULTURAL BANDA DE MÚSICA \"EL ÁNGEL\"", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.280824, 39.559156 ], [ -1.280839, 39.5592 ], [ -1.280729, 39.559211 ], [ -1.28071, 39.559167 ], [ -1.280824, 39.559156 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "ASOCIACIÓN CULTURAL BANDA DE MÚSICA \"EL ÁNGEL\"", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.28071, 39.559167 ], [ -1.28066, 39.55905 ], [ -1.280805, 39.559038 ], [ -1.280821, 39.55915 ], [ -1.280824, 39.559156 ], [ -1.28071, 39.559167 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal Don Luis García Ejarque (Caudete de las Fuentes,  Valencia/València) · COLECCIÓN MUSEOGRÁFICA PERMANENTE LUIS GARCÍA DE FUENTES", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.27879, 39.558675 ], [ -1.278841, 39.558698 ], [ -1.278753, 39.55881 ], [ -1.278713, 39.558789 ], [ -1.278725, 39.558774 ], [ -1.278715, 39.558772 ], [ -1.27879, 39.558675 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal Don Luis García Ejarque (Caudete de las Fuentes,  Valencia/València) · COLECCIÓN MUSEOGRÁFICA PERMANENTE LUIS GARCÍA DE FUENTES", "fuente": "cat_cultural", "niveles": "0,1", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.278753, 39.55881 ], [ -1.278749, 39.55882 ], [ -1.278763, 39.558903 ], [ -1.278693, 39.558908 ], [ -1.278681, 39.55891 ], [ -1.278625, 39.558885 ], [ -1.278641, 39.558864 ], [ -1.278523, 39.558808 ], [ -1.27846, 39.558782 ], [ -1.278525, 39.558695 ], [ -1.278531, 39.558687 ], [ -1.278715, 39.558772 ], [ -1.278725, 39.558774 ], [ -1.278713, 39.558789 ], [ -1.278753, 39.55881 ] ] ] } }
+]
+}

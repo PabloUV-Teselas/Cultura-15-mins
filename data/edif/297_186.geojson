@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "297_186",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Jalance,  Valencia/València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.077404, 39.191769 ], [ -1.07745, 39.191782 ], [ -1.077413, 39.19186 ], [ -1.077369, 39.191846 ], [ -1.077404, 39.191769 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Jalance,  Valencia/València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.077327, 39.191749 ], [ -1.077365, 39.191757 ], [ -1.077366, 39.191758 ], [ -1.077404, 39.191769 ], [ -1.077369, 39.191846 ], [ -1.07733, 39.191833 ], [ -1.077287, 39.19182 ], [ -1.077262, 39.191812 ], [ -1.077263, 39.191809 ], [ -1.077251, 39.191804 ], [ -1.077285, 39.191772 ], [ -1.077312, 39.191777 ], [ -1.077327, 39.191749 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Agencia de Lectura Municipal (Jalance,  Valencia/València)", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.077285, 39.191772 ], [ -1.077312, 39.191745 ], [ -1.077327, 39.191749 ], [ -1.077312, 39.191777 ], [ -1.077285, 39.191772 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓN MUSICAL DE JALANCE", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.076429, 39.189792 ], [ -1.076442, 39.189778 ], [ -1.076477, 39.189796 ], [ -1.076465, 39.189811 ], [ -1.076429, 39.189792 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓN MUSICAL DE JALANCE", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.076511, 39.189814 ], [ -1.076477, 39.189853 ], [ -1.07641, 39.189816 ], [ -1.076429, 39.189792 ], [ -1.076465, 39.189811 ], [ -1.076477, 39.189796 ], [ -1.076511, 39.189814 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "UNIÓN MUSICAL DE JALANCE", "fuente": "planta_baja_no_confirmada", "niveles": "0", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -1.076511, 39.189814 ], [ -1.076591, 39.189856 ], [ -1.076557, 39.189896 ], [ -1.076477, 39.189853 ], [ -1.076511, 39.189814 ] ] ] } }
+]
+}

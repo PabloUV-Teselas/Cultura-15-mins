@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "317_201",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Pública Municipal de La Canyada (Paterna,  Valencia/València)", "fuente": "cat_no_residencial", "niveles": "0,1", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.488551, 39.528161 ], [ -0.488464, 39.528098 ], [ -0.488532, 39.528042 ], [ -0.488617, 39.528104 ], [ -0.488612, 39.528109 ], [ -0.488551, 39.528161 ] ] ] } }
+]
+}

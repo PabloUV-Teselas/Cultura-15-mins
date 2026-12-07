@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "319_173",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "UNIÓ MUSICAL DE LA POBLA DEL DUC · Agencia de Lectura Municipal (La Pobla del Duc, València)", "fuente": "edificio_cultural", "niveles": "todo", "plantas": 3.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ -0.419857, 38.905721 ], [ -0.419859, 38.905729 ], [ -0.419877, 38.905799 ], [ -0.419883, 38.905821 ], [ -0.419727, 38.90584 ], [ -0.419719, 38.905796 ], [ -0.419716, 38.90578 ], [ -0.419736, 38.905777 ], [ -0.41973, 38.905737 ], [ -0.419857, 38.905721 ] ] ] } }
+]
+}

@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "395_309",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Guillem de Berguedà (Puig-reig, Barcelona) · Fundació Cultural Tèxtil Radium (Puig-reig, Barcelona). Biblioteca", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 2.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.879546, 41.974575 ], [ 1.87942, 41.974575 ], [ 1.87942, 41.97463 ], [ 1.87942, 41.974678 ], [ 1.879548, 41.974679 ], [ 1.879546, 41.974575 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "Biblioteca Guillem de Berguedà (Puig-reig, Barcelona) · Fundació Cultural Tèxtil Radium (Puig-reig, Barcelona). Biblioteca", "fuente": "cat_no_residencial", "niveles": "0", "plantas": 1.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.879228, 41.974575 ], [ 1.879156, 41.974575 ], [ 1.879244, 41.974677 ], [ 1.879316, 41.974677 ], [ 1.879306, 41.974665 ], [ 1.879228, 41.974575 ] ] ] } },
+{ "type": "Feature", "properties": { "nombres": "VELLA", "fuente": "direccion", "niveles": "0", "plantas": 4.0 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 1.879546, 41.974498 ], [ 1.879328, 41.974498 ], [ 1.879328, 41.9745 ], [ 1.879327, 41.974575 ], [ 1.879374, 41.974575 ], [ 1.87942, 41.974575 ], [ 1.879546, 41.974575 ], [ 1.879546, 41.974498 ] ] ] } }
+]
+}
