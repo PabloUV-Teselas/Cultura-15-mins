@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <title>Cultura a 15 minutos</title>
   <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
@@ -47,7 +47,8 @@
   </div>
 
   <button id="btn-gps" title="Usar mi ubicación">📍</button>
-  <section id="panel">
+  <section id="panel" class="plegado">
+    <div id="asa"></div>
     <h2 id="titulo">Toca el mapa o activa tu ubicación</h2>
     <ul id="lista"></ul>
   </section>

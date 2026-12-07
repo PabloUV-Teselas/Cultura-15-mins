@@ -69,3 +69,23 @@ html, body { margin: 0; height: 100%; font-family: -apple-system, system-ui, san
   padding: 5px 10px; font-size: 12px; cursor: pointer; font-weight: 600;
 }
 .ciudades button.activo { background: #333; border-color: #333; color: #fff; }
+
+/* ===== Ajustes para móvil: panel inferior plegable ===== */
+#panel {
+  height: auto; max-height: 55vh;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  transition: max-height .25s ease;
+}
+#panel.plegado { max-height: calc(62px + env(safe-area-inset-bottom)); overflow: hidden; }
+#asa { width: 40px; height: 5px; border-radius: 3px; background: #ccc; margin: 0 auto 6px; cursor: pointer; }
+#titulo { cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+#titulo::after { content: "▲"; font-size: 12px; color: #999; }
+#panel:not(.plegado) #titulo::after { content: "▼"; }
+
+#btn-gps { bottom: calc(78px + env(safe-area-inset-bottom)); transition: bottom .25s ease; }
+body.lista-abierta #btn-gps { bottom: calc(55vh + 16px); }
+
+@media (max-width: 600px) {
+  #controles { width: auto; left: 10px; right: 64px; top: calc(10px + env(safe-area-inset-top)); padding: 10px 12px; }
+  #controles h1 { font-size: 14px; }
+}

@@ -43,6 +43,31 @@ const mapa = new maplibregl.Map({
 });
 mapa.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "top-right");
 
+// Botón 2D / 3D: el texto indica a qué vista cambias al pulsarlo
+class Control3D {
+  onAdd(map) {
+    const div = document.createElement("div");
+    div.className = "maplibregl-ctrl maplibregl-ctrl-group";
+    const b = document.createElement("button");
+    b.type = "button";
+    b.title = "Cambiar entre vista 2D y 3D";
+    b.style.fontWeight = "700";
+    b.style.fontSize = "12px";
+    const etiqueta = () => { b.textContent = map.getPitch() > 10 ? "2D" : "3D"; };
+    b.onclick = () => {
+      if (map.getPitch() > 10) map.easeTo({ pitch: 0, bearing: 0, duration: 600 });
+      else map.easeTo({ pitch: 55, bearing: -20, duration: 600 });
+    };
+    map.on("pitchend", etiqueta);
+    etiqueta();
+    div.append(b);
+    this.div = div;
+    return div;
+  }
+  onRemove() { this.div.remove(); }
+}
+mapa.addControl(new Control3D(), "top-right");
+
 
 // ===== UTILIDADES ============================================================
 function aviso(texto) { document.getElementById("aviso").textContent = texto || ""; }
@@ -277,7 +302,10 @@ function pintarLista(cerca) {
     const info = document.createElement("span");
     info.textContent = `${p.min} min · ${(p.tipo || "").toLowerCase()}`;
     li.append(nombre, info);
-    li.onclick = () => mapa.flyTo({ center: f.geometry.coordinates, zoom: 18, pitch: 60 });
+    li.onclick = () => {
+      plegarLista(true);
+      mapa.flyTo({ center: f.geometry.coordinates, zoom: 18, pitch: 60 });
+    };
     ul.append(li);
   }
 }
@@ -402,3 +430,21 @@ document.getElementById("btn-gps").onclick = () => {
     { enableHighAccuracy: true, maximumAge: 5000 }
   );
 };
+
+
+// ===== AJUSTES PARA MÓVIL ====================================================
+// Lista inferior plegable: se abre y se cierra tocando el título o el asa.
+function plegarLista(plegar) {
+  const panel = document.getElementById("panel");
+  panel.classList.toggle("plegado", plegar);
+  document.body.classList.toggle("lista-abierta", !plegar);
+}
+const alternarLista = () => plegarLista(!document.getElementById("panel").classList.contains("plegado"));
+document.getElementById("titulo").onclick = alternarLista;
+document.getElementById("asa").onclick = alternarLista;
+
+// En pantallas estrechas, el panel de control empieza plegado
+if (window.innerWidth < 600) {
+  document.getElementById("controles").classList.add("plegado");
+  document.getElementById("plegar").textContent = "+";
+}
