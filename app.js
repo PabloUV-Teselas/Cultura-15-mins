@@ -448,3 +448,10 @@ if (window.innerWidth < 600) {
   document.getElementById("controles").classList.add("plegado");
   document.getElementById("plegar").textContent = "+";
 }
+
+
+// ===== MODO APP ==============================================================
+// Registra el service worker (sw.js), que guarda la app en el móvil.
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}

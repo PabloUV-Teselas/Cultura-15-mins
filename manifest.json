@@ -1,0 +1,16 @@
+{
+  "name": "Cultura a 15 minutos",
+  "short_name": "Cultura 15",
+  "description": "Equipamientos culturales a un paseo de distancia en València y Barcelona",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf8f2",
+  "theme_color": "#7a0d1c",
+  "lang": "es",
+  "icons": [
+    { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
