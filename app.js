@@ -32,6 +32,7 @@ const tilesRed = new Set(), tilesEdif = new Map();
 const nodos = [], vecinos = [], claveNodo = new Map(), rejilla = new Map();
 
 let marcador = null, siguiendo = false, primeraPosicion = true;
+let origenEsGPS = false;           // el cálculo parte de tu ubicación o de un toque en el mapa
 let ultimoOrigen = CIUDADES.valencia, turno = 0;
 
 
@@ -287,6 +288,7 @@ async function calcular(p) {
 
   if (!marcador) marcador = new maplibregl.Marker({ color: "#7a0d1c" }).setLngLat(p).addTo(mapa);
   else marcador.setLngLat(p);
+  marcador.getElement().style.display = origenEsGPS ? "none" : "";   // con GPS manda el avatar
 }
 
 function pintarLista(cerca) {
@@ -337,6 +339,7 @@ perfiles.forEach(b => b.onclick = () => {
 ciudades.forEach(b => b.onclick = () => {
   ciudades.forEach(x => x.classList.toggle("activo", x === b));
   const c = CIUDADES[b.dataset.ciudad];
+  origenEsGPS = false;
   mapa.flyTo({ center: c, zoom: 16, pitch: 55 });
   calcular(c);
 });
@@ -415,6 +418,7 @@ mapa.on("click", e => {
     if (lista.length) abrirFicha(lista, [e.lngLat.lng, e.lngLat.lat]);
     else new maplibregl.Popup().setLngLat(e.lngLat).setText(f.properties.nombres || "").addTo(mapa);
   } else {
+    origenEsGPS = false;
     calcular([e.lngLat.lng, e.lngLat.lat]);
   }
 });
@@ -488,21 +492,245 @@ function abrirFicha(lista, lngLat) {
     .setLngLat(lngLat).setDOMContent(cont).addTo(mapa);
 }
 
+// ===== TU UBICACIÓN: avatar, brújula y botón para volver ======================
+let yo = null, conoYo = null, posYo = null;
+let tieneBrujula = false, rumboSuave = null;
+
 document.getElementById("btn-gps").onclick = () => {
   if (!navigator.geolocation) { aviso("Tu navegador no permite la ubicación."); return; }
+  activarBrujula();                       // el iPhone solo pide permiso dentro de un toque
+  if (posYo) {                            // ya te tenemos: volver a donde estás
+    origenEsGPS = true;
+    mapa.flyTo({ center: posYo, zoom: Math.max(mapa.getZoom(), 16) });
+    calcular(posYo);
+  }
   if (siguiendo) return;
   siguiendo = true;
   aviso("Buscando tu ubicación…");
   navigator.geolocation.watchPosition(
     pos => {
       const p = [pos.coords.longitude, pos.coords.latitude];
-      if (primeraPosicion) { mapa.flyTo({ center: p, zoom: 16 }); primeraPosicion = false; }
-      calcular(p);
+      const antes = posYo;
+      posYo = p;
+      ponerYo(p);
+      // Sin brújula (por ejemplo en ordenador), el rumbo sale del propio movimiento
+      const h = pos.coords.heading;
+      if (!tieneBrujula && h != null && !isNaN(h) && (pos.coords.speed || 0) > 0.5) girarCono(h);
+      if (primeraPosicion) {
+        primeraPosicion = false;
+        origenEsGPS = true;
+        mapa.flyTo({ center: p, zoom: 16 });
+        calcular(p);
+      } else if (origenEsGPS && (!antes || distM(antes, p) > 15)) {
+        calcular(p);                      // solo recalcula si te has movido algo
+      }
     },
     err => { aviso("No se pudo obtener tu ubicación: " + err.message); siguiendo = false; },
     { enableHighAccuracy: true, maximumAge: 5000 }
   );
 };
+
+function ponerYo(p) {
+  if (!yo) {
+    const cono = document.createElement("div");
+    cono.className = "cono-yo";
+    cono.style.visibility = "hidden";
+    cono.innerHTML = `<svg viewBox="0 0 120 120" width="120" height="120">
+      <defs><radialGradient id="gcono" cx="60" cy="60" r="59" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="#7a0d1c" stop-opacity=".55"/>
+        <stop offset="1" stop-color="#7a0d1c" stop-opacity="0"/></radialGradient></defs>
+      <path d="M60 60 L32 8 A59 59 0 0 1 88 8 Z" fill="url(#gcono)"/></svg>`;
+    conoYo = new maplibregl.Marker({ element: cono, rotationAlignment: "map", pitchAlignment: "map" })
+      .setLngLat(p).addTo(mapa);
+
+    const el = document.createElement("div");
+    el.className = "avatar-yo";
+    el.title = "Toca para cambiar tu avatar";
+    el.addEventListener("click", ev => { ev.stopPropagation(); abrirEditor(); });
+    yo = new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat(p).addTo(mapa);
+    pintarAvatar();
+  }
+  yo.setLngLat(p);
+  conoYo.setLngLat(p);
+}
+
+// El cono gira con el norte del mapa, así que al rotar el mapa sigue apuntando bien
+function girarCono(h) {
+  if (!conoYo) return;
+  if (rumboSuave == null) rumboSuave = h;
+  else {
+    const d = ((h - rumboSuave + 540) % 360) - 180;   // camino más corto entre ángulos
+    rumboSuave = (rumboSuave + d * 0.3 + 360) % 360;  // suavizado para que no tiemble
+  }
+  conoYo.getElement().style.visibility = "visible";
+  conoYo.setRotation(rumboSuave);
+}
+
+function activarBrujula() {
+  if (activarBrujula.hecho || typeof DeviceOrientationEvent === "undefined") return;
+  activarBrujula.hecho = true;
+  const escuchar = () => {
+    const tipo = "ondeviceorientationabsolute" in window ? "deviceorientationabsolute" : "deviceorientation";
+    window.addEventListener(tipo, e => {
+      let h = e.webkitCompassHeading;                       // iPhone
+      if (h == null && e.absolute && e.alpha != null) h = 360 - e.alpha;   // Android
+      if (h == null || isNaN(h)) return;
+      tieneBrujula = true;
+      girarCono(h + ((screen.orientation && screen.orientation.angle) || 0));
+    });
+  };
+  if (typeof DeviceOrientationEvent.requestPermission === "function") {
+    DeviceOrientationEvent.requestPermission()
+      .then(r => { if (r === "granted") escuchar(); }).catch(() => {});
+  } else escuchar();
+}
+
+
+// ===== AVATAR PERSONALIZABLE (pixel art propio) ==============================
+const OPC = {
+  piel:     ["#f6d2b8", "#e0a982", "#b5774f", "#7a4a2e"],
+  peinado:  ["corto", "largo", "moño", "rapado", "gorra"],
+  pelo:     ["#2b1d14", "#6b3e1f", "#c98b3c", "#e8d27a", "#b8312b", "#8a8a8a"],
+  camiseta: ["#b8312b", "#d6297a", "#2f6db5", "#3c8d4f", "#eea04a", "#333333", "#f2f2f2"],
+  pantalon: ["#2a3d66", "#3b3b3b", "#7a5c3a", "#5a6e3a", "#d9d2c3"]
+};
+const NOMBRES = { piel: "Piel", peinado: "Peinado", pelo: "Pelo", camiseta: "Camiseta", pantalon: "Pantalón" };
+let avatar = { piel: 0, peinado: "corto", pelo: 0, camiseta: 0, pantalon: 0 };
+try { const g = JSON.parse(localStorage.getItem("avatar")); if (g) avatar = { ...avatar, ...g }; } catch (e) {}
+const guardarAvatar = () => { try { localStorage.setItem("avatar", JSON.stringify(avatar)); } catch (e) {} };
+
+// Cuerpo base en una rejilla de 12 x 16. H pelo, S piel, E ojos, M boca,
+// T camiseta, P pantalón, Z zapatos, G gorra
+const BASE = [
+  "............",
+  "....HHHH....",
+  "...HHHHHH...",
+  "..HHHHHHHH..",
+  "..HSSSSSSH..",
+  "..SSESSESS..",
+  "..SSSSSSSS..",
+  "...SSMMSS...",
+  "...TTTTTT...",
+  "..TTTTTTTT..",
+  ".STTTTTTTTS.",
+  ".STTTTTTTTS.",
+  ".S.PPPPPP.S.",
+  "...PP..PP...",
+  "...PP..PP...",
+  "..ZZZ..ZZZ.."
+];
+
+function rejillaAvatar(a) {
+  const g = BASE.map(f => f.split(""));
+  const pon = (y, fila) => { g[y] = fila.split(""); };
+  if (a.peinado === "moño") pon(0, ".....HH.....");
+  if (a.peinado === "rapado") { pon(1, "............"); pon(2, "...HHHHHH..."); pon(4, "..SSSSSSSS.."); }
+  if (a.peinado === "gorra") { pon(1, "....GGGG...."); pon(2, "...GGGGGG..."); pon(3, "..GGGGGGGGGG"); }
+  if (a.peinado === "largo") {
+    for (let y = 4; y <= 9; y++) for (const x of [1, 10]) if (g[y][x] === ".") g[y][x] = "H";
+    for (let y = 6; y <= 8; y++) for (const x of [2, 9]) if (g[y][x] === ".") g[y][x] = "H";
+  }
+  return g;
+}
+
+function oscurecer(hex, k) {
+  const n = parseInt(hex.slice(1), 16);
+  const c = [n >> 16, (n >> 8) & 255, n & 255].map(v => Math.round(v * k));
+  return "#" + c.map(v => v.toString(16).padStart(2, "0")).join("");
+}
+
+function avatarSVG(a, s) {
+  const g = rejillaAvatar(a), H = g.length, W = g[0].length;
+  const piel = OPC.piel[a.piel];
+  const color = { H: OPC.pelo[a.pelo], S: piel, E: "#1d1d1d", M: oscurecer(piel, 0.7),
+                  T: OPC.camiseta[a.camiseta], P: OPC.pantalon[a.pantalon], Z: "#2a2a2a",
+                  G: oscurecer(OPC.camiseta[a.camiseta], 0.8) };
+  const lleno = (x, y) => y >= 0 && y < H && x >= 0 && x < W && g[y][x] !== ".";
+  let r = "";
+  for (let y = -1; y <= H; y++) for (let x = -1; x <= W; x++) {
+    let c = null;
+    if (lleno(x, y)) c = color[g[y][x]];
+    else if (lleno(x - 1, y) || lleno(x + 1, y) || lleno(x, y - 1) || lleno(x, y + 1)) c = "#2b1a1a";
+    if (c) r += `<rect x="${x}" y="${y}" width="1.02" height="1.02" fill="${c}"/>`;
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 ${W + 2} ${H + 3}"
+    width="${(W + 2) * s}" height="${(H + 3) * s}">
+    <ellipse cx="${W / 2}" cy="${H + 1}" rx="5" ry="1.1" fill="rgba(0,0,0,.25)"/>
+    <g shape-rendering="crispEdges">${r}</g></svg>`;
+}
+
+function pintarAvatar() {
+  if (yo) yo.getElement().innerHTML = avatarSVG(avatar, 2.6);
+}
+
+function abrirEditor() {
+  let m = document.getElementById("editor");
+  if (!m) {
+    m = document.createElement("div");
+    m.id = "editor";
+    m.addEventListener("click", e => { if (e.target === m) m.classList.remove("abierto"); });
+    document.body.append(m);
+  }
+  const dibujar = () => {
+    m.innerHTML = "";
+    const caja = document.createElement("div");
+    caja.className = "editor-caja";
+    const h = document.createElement("h3");
+    h.textContent = "Tu avatar";
+    const vista = document.createElement("div");
+    vista.className = "editor-vista";
+    vista.innerHTML = avatarSVG(avatar, 8);
+    caja.append(h, vista);
+
+    for (const k of Object.keys(OPC)) {
+      const fila = document.createElement("div");
+      fila.className = "editor-fila";
+      const t = document.createElement("b");
+      t.textContent = NOMBRES[k];
+      const muestras = document.createElement("div");
+      muestras.className = "muestras";
+      OPC[k].forEach((v, i) => {
+        const b = document.createElement("button");
+        const valor = k === "peinado" ? v : i;
+        if (k === "peinado") {
+          b.className = "peinado";
+          b.innerHTML = avatarSVG({ ...avatar, peinado: v }, 2.2);
+          b.title = v;
+        } else {
+          b.className = "muestra";
+          b.style.background = v;
+        }
+        if (avatar[k] === valor) b.classList.add("activo");
+        b.onclick = () => { avatar[k] = valor; guardarAvatar(); pintarAvatar(); dibujar(); };
+        muestras.append(b);
+      });
+      fila.append(t, muestras);
+      caja.append(fila);
+    }
+
+    const botones = document.createElement("div");
+    botones.className = "editor-botones";
+    const azar = document.createElement("button");
+    azar.textContent = "🎲 Aleatorio";
+    azar.onclick = () => {
+      for (const k of Object.keys(OPC)) {
+        const i = Math.floor(Math.random() * OPC[k].length);
+        avatar[k] = k === "peinado" ? OPC[k][i] : i;
+      }
+      guardarAvatar(); pintarAvatar(); dibujar();
+    };
+    const listo = document.createElement("button");
+    listo.textContent = "Listo";
+    listo.className = "principal";
+    listo.onclick = () => m.classList.remove("abierto");
+    botones.append(azar, listo);
+    caja.append(botones);
+    m.append(caja);
+  };
+  dibujar();
+  m.classList.add("abierto");
+}
+document.getElementById("btn-avatar").onclick = abrirEditor;
 
 
 // ===== AJUSTES PARA MÓVIL ====================================================

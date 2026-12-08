@@ -82,7 +82,7 @@ html, body { margin: 0; height: 100%; font-family: -apple-system, system-ui, san
 #titulo::after { content: "▲"; font-size: 12px; color: #999; }
 #panel:not(.plegado) #titulo::after { content: "▼"; }
 
-#btn-gps { bottom: calc(78px + env(safe-area-inset-bottom)); transition: bottom .25s ease; }
+#btn-gps { bottom: calc(110px + env(safe-area-inset-bottom)); transition: bottom .25s ease; }
 body.lista-abierta #btn-gps { bottom: calc(55vh + 16px); }
 
 @media (max-width: 600px) {
@@ -102,3 +102,32 @@ body.lista-abierta #btn-gps { bottom: calc(55vh + 16px); }
 .accion { text-decoration: none; border: 1px solid #ccc; background: #fff; color: #333;
   border-radius: 14px; padding: 6px 10px; font-size: 12px; font-weight: 600; }
 .accion.llamar { background: #7a0d1c; border-color: #7a0d1c; color: #fff; }
+
+/* Tu ubicación: avatar y cono de orientación */
+.avatar-yo { cursor: pointer; }
+.avatar-yo svg { display: block; filter: drop-shadow(0 1px 1px rgba(0,0,0,.25)); }
+.cono-yo { pointer-events: none; }
+
+/* Botón y editor de avatar */
+.btn-avatar { margin-top: 8px; width: 100%; border: 1px solid #ccc; background: #fff;
+  border-radius: 14px; padding: 5px 10px; font-size: 12px; font-weight: 600; cursor: pointer; }
+#editor { position: fixed; inset: 0; z-index: 10; background: rgba(0,0,0,.35);
+  display: none; align-items: center; justify-content: center; }
+#editor.abierto { display: flex; }
+.editor-caja { background: #fbf8f2; border-radius: 14px; padding: 14px 16px; width: min(320px, 90vw);
+  max-height: 85vh; overflow-y: auto; font-size: 13px; color: #333; box-shadow: 0 4px 20px rgba(0,0,0,.3); }
+.editor-caja h3 { margin: 0 0 6px; font-size: 15px; }
+.editor-vista { display: flex; justify-content: center; padding: 6px 0 10px;
+  background: linear-gradient(#f3ece0, #e9dfcf); border-radius: 10px; }
+.editor-fila { margin: 10px 0; }
+.editor-fila b { display: block; margin-bottom: 5px; }
+.muestras { display: flex; flex-wrap: wrap; gap: 7px; align-items: flex-end; }
+.muestra { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #fff;
+  box-shadow: 0 0 0 1px #ccc; cursor: pointer; padding: 0; }
+.muestra.activo { box-shadow: 0 0 0 2px #7a0d1c; }
+.peinado { border: 1px solid #ccc; background: #fff; border-radius: 8px; padding: 2px; cursor: pointer; line-height: 0; }
+.peinado.activo { border-color: #7a0d1c; box-shadow: 0 0 0 1px #7a0d1c; }
+.editor-botones { display: flex; gap: 8px; margin-top: 12px; }
+.editor-botones button { flex: 1; border: 1px solid #ccc; background: #fff; border-radius: 14px;
+  padding: 7px; font-size: 13px; font-weight: 600; cursor: pointer; }
+.editor-botones button.principal { background: #7a0d1c; border-color: #7a0d1c; color: #fff; }
