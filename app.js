@@ -499,14 +499,18 @@ let tieneBrujula = false, rumboSuave = null;
 document.getElementById("btn-gps").onclick = () => {
   if (!navigator.geolocation) { aviso("Tu navegador no permite la ubicación."); return; }
   activarBrujula();                       // el iPhone solo pide permiso dentro de un toque
+  iniciarUbicacion(false);
+};
+
+function iniciarUbicacion(automatico) {
   if (posYo) {                            // ya te tenemos: volver a donde estás
     origenEsGPS = true;
     mapa.flyTo({ center: posYo, zoom: Math.max(mapa.getZoom(), 16) });
     calcular(posYo);
   }
-  if (siguiendo) return;
+  if (siguiendo || !navigator.geolocation) return;
   siguiendo = true;
-  aviso("Buscando tu ubicación…");
+  if (!automatico) aviso("Buscando tu ubicación…");
   navigator.geolocation.watchPosition(
     pos => {
       const p = [pos.coords.longitude, pos.coords.latitude];
@@ -525,10 +529,26 @@ document.getElementById("btn-gps").onclick = () => {
         calcular(p);                      // solo recalcula si te has movido algo
       }
     },
-    err => { aviso("No se pudo obtener tu ubicación: " + err.message); siguiendo = false; },
+    err => {
+      siguiendo = false;
+      if (automatico) aviso(null);        // al entrar, si no hay permiso, se queda en València sin molestar
+      else aviso("No se pudo obtener tu ubicación: " + err.message);
+    },
     { enableHighAccuracy: true, maximumAge: 5000 }
   );
-};
+}
+
+// Al entrar: buscar tu ubicación sin pulsar nada
+mapa.once("idle", () => iniciarUbicacion(true));
+// La brújula necesita un toque: se activa con el primero que hagas en la pantalla
+document.addEventListener("click", () => activarBrujula(), { once: true });
+
+// El botón de ubicación se coloca siempre justo encima de la lista, mida lo que mida
+const panelEl = document.getElementById("panel"), gpsEl = document.getElementById("btn-gps");
+function colocarGPS() { gpsEl.style.bottom = (panelEl.getBoundingClientRect().height + 16) + "px"; }
+if (window.ResizeObserver) new ResizeObserver(colocarGPS).observe(panelEl);
+window.addEventListener("resize", colocarGPS);
+colocarGPS();
 
 function ponerYo(p) {
   if (!yo) {
