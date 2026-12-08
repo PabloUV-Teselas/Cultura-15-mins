@@ -51,7 +51,8 @@ class Control3D {
     div.className = "maplibregl-ctrl maplibregl-ctrl-group";
     const b = document.createElement("button");
     b.type = "button";
-    b.title = "Cambiar entre vista 2D y 3D";
+    b.title = t("vista");
+    b.dataset.i18nTitle = "vista";
     b.style.fontWeight = "700";
     b.style.fontSize = "12px";
     const etiqueta = () => { b.textContent = map.getPitch() > 10 ? "2D" : "3D"; };
@@ -231,7 +232,7 @@ async function calcular(p) {
   const ids = tilesAlrededor(p, lim + 300);
   const faltan = ids.some(id => (indiceRed.has(id) && !tilesRed.has(id)) ||
                                 (indiceEdif.has(id) && !tilesEdif.has(id)));
-  if (faltan) aviso("Cargando calles…");
+  if (faltan) aviso(t("cargandoCalles"));
   await Promise.all(ids.flatMap(id => [cargarRed(id), cargarEdif(id)]));
   if (miTurno !== turno) return;           // ya se pidió otro cálculo más reciente
   pintarEdificios();
@@ -239,7 +240,7 @@ async function calcular(p) {
   // 2. Cruce de salida
   const { nodo: n0, dist: acceso } = nodoMasCercano(p);
   if (n0 < 0 || acceso > 300) {
-    aviso("Aquí no hay datos. La app cubre las provincias de València y Barcelona.");
+    aviso(t("sinDatos"));
     return;
   }
   aviso(null);
@@ -284,7 +285,7 @@ async function calcular(p) {
   pintarLista(cerca);
 
   document.getElementById("stats").textContent =
-    `${visitados.length.toLocaleString("es")} cruces recorridos en ${Math.round(performance.now() - t0)} ms`;
+    t("stats", { n: visitados.length.toLocaleString(IDIOMA === "en" ? "en" : "es"), ms: Math.round(performance.now() - t0) });
 
   if (!marcador) marcador = new maplibregl.Marker({ color: "#7a0d1c" }).setLngLat(p).addTo(mapa);
   else marcador.setLngLat(p);
@@ -293,7 +294,7 @@ async function calcular(p) {
 
 function pintarLista(cerca) {
   document.getElementById("titulo").textContent =
-    `${cerca.length} equipamientos a ${MINUTOS} minutos o menos`;
+    t("titulo", { n: cerca.length, m: MINUTOS });
   const ul = document.getElementById("lista");
   ul.innerHTML = "";
   for (const f of cerca) {
@@ -302,7 +303,7 @@ function pintarLista(cerca) {
     const nombre = document.createElement("strong");
     nombre.textContent = p.nombre;
     const info = document.createElement("span");
-    info.textContent = `${p.min} min · ${(p.tipo || "").toLowerCase()}`;
+    info.textContent = `${p.min} min · ${tipoTraducido(p.tipo)}`;
     li.append(nombre, info);
     li.onclick = () => {
       plegarLista(true);
@@ -463,7 +464,7 @@ function bloqueFicha(f) {
   h.textContent = p.nombre;
   const sub = document.createElement("span");
   sub.className = "sub";
-  sub.textContent = [(p.tipo || "").toLowerCase(), p.min != null && p.cerca ? `${p.min} min andando` : null]
+  sub.textContent = [tipoTraducido(p.tipo), p.min != null && p.cerca ? t("andando", { m: p.min }) : null]
     .filter(Boolean).join(" · ");
   const dir = document.createElement("span");
   dir.className = "dir";
@@ -472,13 +473,13 @@ function bloqueFicha(f) {
   const acciones = document.createElement("div");
   acciones.className = "acciones";
   const tel = p.telefono && limpiarTel(p.telefono);
-  if (tel) acciones.append(boton("📞 Llamar", "tel:" + tel, "llamar"));
-  if (p.web) acciones.append(boton("🌐 Web", limpiarWeb(p.web)));
-  if (p.email) acciones.append(boton("✉️ Correo", "mailto:" + limpiarMail(p.email)));
+  if (tel) acciones.append(boton(t("llamar"), "tel:" + tel, "llamar"));
+  if (p.web) acciones.append(boton(t("web"), limpiarWeb(p.web)));
+  if (p.email) acciones.append(boton(t("correo"), "mailto:" + limpiarMail(p.email)));
   const ruta = esIOS
     ? `https://maps.apple.com/?daddr=${lat},${lon}&dirflg=w`
     : `https://www.google.com/maps/dir/?api=1&destination=${lat},${lon}&travelmode=walking`;
-  acciones.append(boton("🚶 Cómo llegar", ruta));
+  acciones.append(boton(t("llegar"), ruta));
 
   div.append(h, sub, dir, acciones);
   return div;
@@ -497,7 +498,7 @@ let yo = null, conoYo = null, posYo = null;
 let tieneBrujula = false, rumboSuave = null;
 
 document.getElementById("btn-gps").onclick = () => {
-  if (!navigator.geolocation) { aviso("Tu navegador no permite la ubicación."); return; }
+  if (!navigator.geolocation) { aviso(t("sinGeo")); return; }
   activarBrujula();                       // el iPhone solo pide permiso dentro de un toque
   iniciarUbicacion(false);
 };
@@ -510,7 +511,7 @@ function iniciarUbicacion(automatico) {
   }
   if (siguiendo || !navigator.geolocation) return;
   siguiendo = true;
-  if (!automatico) aviso("Buscando tu ubicación…");
+  if (!automatico) aviso(t("buscando"));
   navigator.geolocation.watchPosition(
     pos => {
       const p = [pos.coords.longitude, pos.coords.latitude];
@@ -532,7 +533,7 @@ function iniciarUbicacion(automatico) {
     err => {
       siguiendo = false;
       if (automatico) aviso(null);        // al entrar, si no hay permiso, se queda en València sin molestar
-      else aviso("No se pudo obtener tu ubicación: " + err.message);
+      else aviso(t("errorGeo") + err.message);
     },
     { enableHighAccuracy: true, maximumAge: 5000 }
   );
@@ -565,7 +566,8 @@ function ponerYo(p) {
 
     const el = document.createElement("div");
     el.className = "avatar-yo";
-    el.title = "Toca para cambiar tu avatar";
+    el.title = t("tocaAvatar");
+    el.dataset.i18nTitle = "tocaAvatar";
     el.addEventListener("click", ev => { ev.stopPropagation(); abrirEditor(); });
     yo = new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat(p).addTo(mapa);
     pintarAvatar();
@@ -614,7 +616,6 @@ const OPC = {
   camiseta: ["#b8312b", "#d6297a", "#2f6db5", "#3c8d4f", "#eea04a", "#333333", "#f2f2f2"],
   pantalon: ["#2a3d66", "#3b3b3b", "#7a5c3a", "#5a6e3a", "#d9d2c3"]
 };
-const NOMBRES = { piel: "Piel", peinado: "Peinado", pelo: "Pelo", camiseta: "Camiseta", pantalon: "Pantalón" };
 let avatar = { piel: 0, peinado: "corto", pelo: 0, camiseta: 0, pantalon: 0 };
 try { const g = JSON.parse(localStorage.getItem("avatar")); if (g) avatar = { ...avatar, ...g }; } catch (e) {}
 const guardarAvatar = () => { try { localStorage.setItem("avatar", JSON.stringify(avatar)); } catch (e) {} };
@@ -696,7 +697,7 @@ function abrirEditor() {
     const caja = document.createElement("div");
     caja.className = "editor-caja";
     const h = document.createElement("h3");
-    h.textContent = "Tu avatar";
+    h.textContent = t("tuAvatar");
     const vista = document.createElement("div");
     vista.className = "editor-vista";
     vista.innerHTML = avatarSVG(avatar, 8);
@@ -705,8 +706,8 @@ function abrirEditor() {
     for (const k of Object.keys(OPC)) {
       const fila = document.createElement("div");
       fila.className = "editor-fila";
-      const t = document.createElement("b");
-      t.textContent = NOMBRES[k];
+      const etq = document.createElement("b");
+      etq.textContent = t(k);
       const muestras = document.createElement("div");
       muestras.className = "muestras";
       OPC[k].forEach((v, i) => {
@@ -715,7 +716,7 @@ function abrirEditor() {
         if (k === "peinado") {
           b.className = "peinado";
           b.innerHTML = avatarSVG({ ...avatar, peinado: v }, 2.2);
-          b.title = v;
+          b.title = t(v);
         } else {
           b.className = "muestra";
           b.style.background = v;
@@ -724,14 +725,14 @@ function abrirEditor() {
         b.onclick = () => { avatar[k] = valor; guardarAvatar(); pintarAvatar(); dibujar(); };
         muestras.append(b);
       });
-      fila.append(t, muestras);
+      fila.append(etq, muestras);
       caja.append(fila);
     }
 
     const botones = document.createElement("div");
     botones.className = "editor-botones";
     const azar = document.createElement("button");
-    azar.textContent = "🎲 Aleatorio";
+    azar.textContent = t("aleatorio");
     azar.onclick = () => {
       for (const k of Object.keys(OPC)) {
         const i = Math.floor(Math.random() * OPC[k].length);
@@ -740,7 +741,7 @@ function abrirEditor() {
       guardarAvatar(); pintarAvatar(); dibujar();
     };
     const listo = document.createElement("button");
-    listo.textContent = "Listo";
+    listo.textContent = t("listo");
     listo.className = "principal";
     listo.onclick = () => m.classList.remove("abierto");
     botones.append(azar, listo);
@@ -776,3 +777,20 @@ if (window.innerWidth < 600) {
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
 }
+
+
+// ===== IDIOMA ================================================================
+function cambiarIdioma(id) {
+  IDIOMA = id;
+  try { localStorage.setItem("idioma", id); } catch (e) {}
+  traducirPagina();
+  if (popupFicha) popupFicha.remove();
+  const ed = document.getElementById("editor");
+  if (ed && ed.classList.contains("abierto")) abrirEditor();
+  if (document.getElementById("lista").children.length) recalcular();
+  else document.getElementById("titulo").textContent = t("tocaMapa");
+}
+document.querySelectorAll(".idiomas button").forEach(b => b.onclick = () => cambiarIdioma(b.dataset.idioma));
+traducirPagina();
+document.getElementById("titulo").textContent = t("tocaMapa");
+if (document.getElementById("aviso").textContent) aviso(t("cargandoDatos"));

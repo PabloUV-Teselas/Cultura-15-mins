@@ -131,3 +131,10 @@ body.lista-abierta #btn-gps { bottom: calc(55vh + 16px); }
 .editor-botones button { flex: 1; border: 1px solid #ccc; background: #fff; border-radius: 14px;
   padding: 7px; font-size: 13px; font-weight: 600; cursor: pointer; }
 .editor-botones button.principal { background: #7a0d1c; border-color: #7a0d1c; color: #fff; }
+
+/* Selector de idioma */
+.idiomas { display: flex; gap: 4px; margin-top: 8px; }
+.idiomas button { flex: 1; border: 1px solid #ccc; background: #fff; border-radius: 10px;
+  padding: 3px 0; font-size: 11px; font-weight: 700; color: #555; cursor: pointer; }
+.idiomas button.activo { background: #7a0d1c; border-color: #7a0d1c; color: #fff; }
+#controles h1 b { font-weight: inherit; }

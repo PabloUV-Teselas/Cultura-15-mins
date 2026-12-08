@@ -20,26 +20,32 @@
 
   <div id="controles">
     <div class="cabecera">
-      <h1>Cultura a <span id="t-titulo">15</span> minutos</h1>
-      <button id="plegar" title="Plegar">–</button>
+      <h1><b data-i18n="h1a">Cultura a </b><span id="t-titulo">15</span><b data-i18n="h1b"> minutos</b></h1>
+      <button id="plegar" title="Plegar" data-i18n-title="plegar">–</button>
     </div>
     <div class="cuerpo">
+      <div class="idiomas">
+        <button data-idioma="es">ES</button>
+        <button data-idioma="ca">CA</button>
+        <button data-idioma="va">VA</button>
+        <button data-idioma="en">EN</button>
+      </div>
       <div class="ciudades">
         <button data-ciudad="valencia" class="activo">València</button>
         <button data-ciudad="barcelona">Barcelona</button>
       </div>
       <div class="perfiles">
-        <button data-v="1.4" class="activo">Media</button>
-        <button data-v="1.1">Infantil</button>
-        <button data-v="1.0">Persona mayor</button>
-        <button data-v="1.2">Con carga</button>
-        <button data-v="1.7">Rápido</button>
+        <button data-v="1.4" class="activo" data-i18n="media">Media</button>
+        <button data-v="1.1" data-i18n="infantil">Infantil</button>
+        <button data-v="1.0" data-i18n="mayor">Persona mayor</button>
+        <button data-v="1.2" data-i18n="carga">Con carga</button>
+        <button data-v="1.7" data-i18n="rapido">Rápido</button>
       </div>
 
-      <label>Tiempo <span id="t-val">15 min</span></label>
+      <label><b data-i18n="tiempo">Tiempo</b> <span id="t-val">15 min</span></label>
       <input type="range" id="t" min="5" max="20" step="1" value="15">
 
-      <label>Velocidad <span id="v-val">1.4 m/s (5.0 km/h)</span></label>
+      <label><b data-i18n="velocidad">Velocidad</b> <span id="v-val">1.4 m/s (5.0 km/h)</span></label>
       <input type="range" id="v" min="0.8" max="1.8" step="0.1" value="1.4">
 
       <div class="leyenda">
@@ -49,11 +55,11 @@
         </div>
       </div>
       <p id="stats"></p>
-      <button id="btn-avatar" class="btn-avatar">🧍 Mi avatar</button>
+      <button id="btn-avatar" class="btn-avatar" data-i18n="miAvatar">🧍 Mi avatar</button>
     </div>
   </div>
 
-  <button id="btn-gps" title="Usar mi ubicación">📍</button>
+  <button id="btn-gps" title="Usar mi ubicación" data-i18n-title="usarUbicacion">📍</button>
   <section id="panel" class="plegado">
     <div id="asa"></div>
     <h2 id="titulo">Toca el mapa o activa tu ubicación</h2>
@@ -61,6 +67,7 @@
   </section>
 
   <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="i18n.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

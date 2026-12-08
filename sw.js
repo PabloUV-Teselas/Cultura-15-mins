@@ -8,7 +8,7 @@
 // Al publicar datos nuevos, subir el número de VERSION para renovar la caché.
 // =============================================================================
 const VERSION = "v2";
-const BASICO = ["./", "index.html", "style.css", "app.js", "manifest.json",
+const BASICO = ["./", "index.html", "style.css", "app.js", "i18n.js", "manifest.json",
                 "iconos/icono-192.png", "iconos/apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
