@@ -34,7 +34,8 @@ self.addEventListener("fetch", e => {
         return resp;
       }))));
   } else {
-    e.respondWith(fetch(e.request).then(resp => {
+    // cache "no-cache": pregunta siempre a GitHub si hay versión nueva antes de usar la guardada
+    e.respondWith(fetch(e.request, { cache: "no-cache" }).then(resp => {
       const copia = resp.clone();
       caches.open("base-" + VERSION).then(c => c.put(e.request, copia));
       return resp;
